@@ -10,7 +10,7 @@
 
 ## 2026-12-16 — Phase 3 manifest regeneration
 - Updated `DOCUMENTATION_MANIFEST.json` to public `taha-cs-22/JARVIS`, branch `docs/public-identity-adr-0019`, 444 tracked files, recomputed direct directory counts, 19 ADRs, and current manifest-consistency statements.
-- Regenerated `90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` from commit `4a8d8b7` / tree `c13837b`: 444 tracked files, 443 self-excluded entries, sorted by path, with Git blob SHA-1 and byte sizes.
+- Regenerated `90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` for the 444-file tree: 443 self-excluded entries, sorted by path, with Git blob SHA-1 and byte sizes. It was refreshed after the current-status alignment; the exact baseline commit and tree are recorded in the manifest itself.
 - Validation: 83 relative links checked with zero missing; 55 JSON files parsed; 47/47 JSON Schemas passed Draft 2020-12 meta-schema validation with 47 unique IDs; manifest entries matched the Git tree exactly; worktree clean.
 - Documentation-only. No push, rename, PR change, merge, release or implementation authorization.
 

@@ -1,6 +1,6 @@
 # Master Status — 2026-12-16
 
-**Repository:** Public `taha-cs-22/JARVIS` (rename pending; no second repository). **Base branch:** `main`. **Current baseline branch:** `docs/public-identity-adr-0019`, based on B1 `5f3987c`. **Inventory:** current manifest commit `e347c88` has 444 tracked files; `DOCUMENTATION_MANIFEST.json` records 444 and the Git blob integrity manifest contains 443 self-excluded entries generated from commit `4a8d8b7` / tree `c13837b`.  
+**Repository:** Public `taha-cs-22/JARVIS` (rename pending; no second repository). **Base branch:** `main`. **Current baseline branch:** `docs/public-identity-adr-0019`, based on B1 `5f3987c`. **Inventory:** Phase 3 manifests are current for the 444-file tree; `DOCUMENTATION_MANIFEST.json` records 444 and the Git blob integrity manifest contains 443 self-excluded entries.  
 **Status:** Repaired documentation baseline candidate B1 accepted for preparation only. Batch 67 PR variant excluded by forward commit. ADR-0019 accepted; ADR-0015 superseded. Registered Batch 01–08 source reconciliation is CLOSED. Independent repository validation, CI, full Gate 0 clearance and human release approval remain open; not released.
 
 ## 2026-12-16 baseline and identity update
@@ -9,7 +9,7 @@
 - Batch 67 PR variant is excluded from B1 by a forward deletion commit. The original `73767d3` variant and PR-head `85da87c` variant remain in Git history and byte-for-byte in the external program evidence pack.
 - ADR-0019 establishes the single public repository identity `taha-cs-22/JARVIS`, continuous feature-branch delivery, review/CI requirements and owner-only merge authority. ADR-0015 is superseded for private visibility, hosted identity, repository structure and documentation/schema/test CI; its security and no-deployment boundaries remain in force.
 - `AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md` records duplicate numeric prefixes and conflicting gate sequences. No renumbering or roadmap selection is implied.
-- `DOCUMENTATION_MANIFEST.json` and the Git blob integrity manifest were regenerated in Phase 3: commit `4a8d8b7` records 444 tracked files, and commit `e347c88` adds the 443-entry self-excluded integrity manifest generated from that tree. B1's own 441-file checkpoint remains historical.
+- `DOCUMENTATION_MANIFEST.json` and the Git blob integrity manifest were regenerated in Phase 3 for the 444-file tree: 443 self-excluded entries, with the exact integrity baseline recorded in the manifest itself. B1's own 441-file checkpoint remains historical.
 - PR #1 remains open, Draft and unmerged at `85da87c`; it is untouched and is not the baseline delivery path. A new Draft PR supersedes it for review.
 - Gate 0 remains blocked. No implementation is authorized.
 
