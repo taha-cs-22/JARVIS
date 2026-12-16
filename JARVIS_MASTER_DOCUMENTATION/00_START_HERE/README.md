@@ -1,6 +1,6 @@
 # Start Here
 
-This private repository is the cumulative design blueprint and OpenCode handoff for JARVIS. It is separate from the local implementation workspace and does not replace or modify that workspace.
+This public repository is the cumulative design blueprint and OpenCode handoff for JARVIS. It is separate from the current local implementation workspace and does not replace or modify that workspace.
 
 ## Read in order
 
@@ -11,6 +11,7 @@ This private repository is the cumulative design blueprint and OpenCode handoff 
 5. [OpenCode Implementation Contract](OPENCODE_IMPLEMENTATION_CONTRACT.md) — mandatory authorization and safe-work rules.
 6. [OpenCode First-Run Checklist](OPENCODE_FIRST_RUN_CHECKLIST.md) and [OpenCode Read Order](OPENCODE_READ_ORDER.md).
 7. [Master Capability Registry](MASTER_CAPABILITY_REGISTRY.md), product foundation, master architecture, accepted ADRs, subsystem specifications, capability dossiers, schemas, tests and validation reports.
+8. [Authority Tree and Sequence Reconciliation](AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md) — recorded duplicate-prefix and gate-sequence conflicts; no renumbering or roadmap selection is implied.
 
 ## Authority order
 
@@ -22,7 +23,7 @@ No document in this repository grants implementation, deployment, spending, exte
 
 ## Local workspace and documentation repository
 
-The private GitHub repository is authorized for cumulative JARVIS documentation. The actual implementation workspace remains a separate local Windows project. This documentation authorization does not authorize pushing source code, adding CI/CD, deploying, or moving credentials, personal data or host incident evidence into this repository. See ADR-0015.
+The public GitHub repository is the canonical cumulative JARVIS repository. The current local implementation workspace remains separate and is not modified by documentation work. Public visibility and continuous feature-branch delivery are governed by ADR-0019; the historical private-repository boundary in ADR-0015 is superseded for visibility, identity, repository structure and documentation/schema/test CI. The security exclusions, no-deployment boundary, and separate implementation authorization remain in force. Do not place credentials, personal data, host incident evidence or unreviewed sensitive material in this public repository.
 
 ## Host safety and P3 gate
 

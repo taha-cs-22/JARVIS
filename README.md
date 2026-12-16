@@ -1,6 +1,8 @@
 # JARVIS Master Blueprint
 
-Private cumulative design and OpenCode handoff repository for JARVIS: a local-first, voice-first personal desktop intelligent operations platform.
+Public cumulative design and OpenCode handoff repository for JARVIS: a local-first, voice-first personal desktop intelligent operations platform.
+
+Canonical repository identity: `taha-cs-22/JARVIS` (rename of the existing repository; no second repository). Public visibility is intentional and governed by [ADR-0019](JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0019-UNIFIED_PUBLIC_REPOSITORY_AND_CONTINUOUS_FEATURE_BRANCH_DELIVERY.md).
 
 ## Start here — mandatory for OpenCode
 1. [OpenCode Master Handoff](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_MASTER_HANDOFF.md)
@@ -12,7 +14,7 @@ Private cumulative design and OpenCode handoff repository for JARVIS: a local-fi
 7. [Master Capability Registry](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/MASTER_CAPABILITY_REGISTRY.md)
 
 ## Key design coverage
-- Product vision, functional/non-functional requirements and 18 ADRs (including proposed/benchmark-required decisions) and a crosswalk of all 21 historical ADRs.
+- Product vision, functional/non-functional requirements and 19 ADRs (including proposed/benchmark-required decisions) and a crosswalk of all 21 historical ADRs.
 - Voice-first Egyptian Arabic experience, locked visibility modes, adaptive visual presence and Idea Workspace.
 - Civilization City v2.0, all 12 district blueprints plus Expansion Frontier, and 14 building blueprint files.
 - 27 detailed capability dossiers and six professional-domain playbooks/tool catalogs.
@@ -21,3 +23,5 @@ Private cumulative design and OpenCode handoff repository for JARVIS: a local-fi
 
 ## Important
 Approved design is not implementation authorization. Suggest autonomy and explicit approval are core invariants. Preserve provenance, avoid secrets and sensitive incident evidence, and verify all implementation claims against code and tests. The P3/Windows Sandbox host-safety gate remains separate and must be cleared with explicit approval before resumption.
+
+This is a public repository. Never commit credentials, tokens, private keys, personal data, host incident evidence, malware samples, or unreviewed sensitive material. Public visibility does not relax any security or content boundary.

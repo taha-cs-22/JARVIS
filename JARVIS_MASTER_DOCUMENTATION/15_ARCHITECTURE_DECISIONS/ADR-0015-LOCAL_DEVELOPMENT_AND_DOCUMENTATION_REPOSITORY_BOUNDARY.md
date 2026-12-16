@@ -1,10 +1,13 @@
 # ADR-0015 — Local Development and Documentation Repository Boundary
 
-**Status:** Partially superseded by later explicit user authorization.  
+**Status:** Superseded by ADR-0019 (2026-12-16).  
+**Historical status:** Partially superseded by later explicit user authorization (pre-ADR-0019).  
 **Decision owner:** User.  
 **Historical source:** JARVIS-ADR-020 (Batch 01).  
-**Implementation authorization:** Documentation repository changes only; source-code publishing, CI/CD and deployment remain unauthorized.  
-**Scope:** Separation of the local implementation workspace from the private documentation repository.
+**Implementation authorization:** Historical. Documentation/repository governance only; source-code publishing, deployment and release automation remain unauthorized except for the documentation/schema/test CI foundation explicitly authorized by ADR-0019.  
+**Scope:** Historical separation of the local implementation workspace from the private documentation repository.
+
+> **Supersession note (2026-12-16):** ADR-0019 supersedes this ADR's private visibility, canonical hosted identity, documentation-only repository boundary, and blanket CI prohibition. Documentation and implementation now share the single public repository `taha-cs-22/JARVIS` (rename pending), subject to separate implementation authorization. The security exclusions, no-deployment/no-release-automation and no-host-change boundaries below remain in force. The original decision text is preserved unchanged as historical context; do not apply its “private repository” or “no CI/CD” statements to current work.
 
 ## 1. Context
 

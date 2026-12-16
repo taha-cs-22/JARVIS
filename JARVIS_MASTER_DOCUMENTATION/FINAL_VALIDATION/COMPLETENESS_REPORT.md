@@ -16,7 +16,7 @@
 - Voice-first conversational experience, Egyptian Arabic/code-switching, local wake/audio privacy, dialogue and approval semantics.
 - Visual Presence/Idea Workspace: locked visibility modes, adaptive presentation forms, versioned collaboration and approval-bound handoff.
 - Civilization City v2.0 and detailed blueprints for all 12 districts plus Expansion Frontier.
-- All 27 capability dossiers; ADR-0001 through ADR-0018 plus historical 21-decision crosswalk.
+- All 27 capability dossiers; ADR-0001 through ADR-0019 (ADR-0019 added 2026-12-16) plus historical 21-decision crosswalk.
 - Functional and Non-Functional Requirements indexes.
 - Six-domain intelligence framework and dataset/reference governance.
 - Product Factory and City building interaction/dashboards.

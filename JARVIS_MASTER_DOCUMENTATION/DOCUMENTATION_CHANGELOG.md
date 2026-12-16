@@ -1,4 +1,12 @@
-> **Current-status pointer (2026-12-05):** Entries dated on or before 2026-12-04 are historical checkpoints. OD-031 was CLOSED on 2026-12-04 and OD-032 was CLOSED on 2026-12-05; Batch 02 is 592/592 resolved.
+> **Current-status pointer (2026-12-16):** Entries dated on or before 2026-12-05 are historical checkpoints. The repository is now intentionally public as `taha-cs-22/JARVIS` (rename pending) under ADR-0019; ADR-0015 is superseded for visibility, hosted identity, repository structure and documentation/schema/test CI. Baseline candidate B1 is `5f3987c`. OD-031 was CLOSED on 2026-12-04 and OD-032 on 2026-12-05; Batch 02 is 592/592 resolved.
+
+## 2026-12-16 — Public identity, ADR-0019 and baseline candidate B1
+- Added `15_ARCHITECTURE_DECISIONS/ADR-0019-UNIFIED_PUBLIC_REPOSITORY_AND_CONTINUOUS_FEATURE_BRANCH_DELIVERY.md`. It establishes the single public repository identity `taha-cs-22/JARVIS` by rename, continuous feature-branch delivery, review/CI requirements and owner-only merge authority.
+- Marked ADR-0015 superseded for private visibility, hosted identity, the documentation-only hosting boundary and the blanket CI prohibition; its security, local-workspace, no-deployment and separate implementation-authorization boundaries remain in force.
+- Added `00_START_HERE/AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md` recording the duplicate numeric prefixes and the four conflicting gate sequences, with no renumbering or bulk move authorized.
+- Added `FINAL_VALIDATION/BASELINE_ACCEPTANCE_2026-12-16.md` accepting `5f3987c` as baseline candidate B1, a forward-commit exclusion of the Batch 67 PR variant from `cfb566d`.
+- Updated root README, Start Here README, Master Status, OpenCode Master Handoff, OpenCode Read Order, Documentation Index, Release Manifest and the 2026-12-03 validation run with dated current-status pointers.
+- Documentation-only: no implementation, deployment, provider, purchase, host or permission change. PR #1 remains untouched, Draft and unmerged; B1 is not pushed, not merged and not a release; Gate 0 remains blocked.
 
 ## 2026-12-04 — Batch 02 owner-decision accounting after OD-031 closure (historical checkpoint)
 - Owner approval closes OD-031 and resolves eight source blocks: two from Batch 72 and six from Batch 74.

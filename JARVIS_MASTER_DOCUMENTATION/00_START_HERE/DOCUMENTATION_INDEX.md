@@ -1,5 +1,7 @@
 # Documentation Index
 
+> **Current-status pointer (2026-12-16):** Canonical repository identity is public `taha-cs-22/JARVIS` (rename pending), governed by ADR-0019. ADR-0015 is superseded for visibility, hosted identity, repository structure and documentation/schema/test CI. Baseline candidate B1 is `5f3987c` on `docs/baseline-acceptance-2026-12-16`; see `FINAL_VALIDATION/BASELINE_ACCEPTANCE_2026-12-16.md` and `00_START_HERE/AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md`. This pointer does not authorize implementation.
+
 | Domain | Directory | Focus |
 |---|---|---|
 | Start | 00_START_HERE | Status, rules, capability registry, OpenCode handoff |
@@ -64,7 +66,7 @@ The original Batch 01 index is retained as provenance in the Library archive. It
 | System Context | 02_MASTER_ARCHITECTURE/SYSTEM_CONTEXT_AND_EXTERNAL_ACTORS.md |
 | Master Architecture | 02_MASTER_ARCHITECTURE/MASTER_ARCHITECTURE_DETAILED.md |
 | Architecture Principles | 02_MASTER_ARCHITECTURE/ARCHITECTURE_PRINCIPLES_AND_INVARIANTS.md |
-| Architecture Decision Records | 15_ARCHITECTURE_DECISIONS/ADR-0001..ADR-0018 and 18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_ADR_CROSSWALK.md |
+| Architecture Decision Records | 15_ARCHITECTURE_DECISIONS/ADR-0001..ADR-0019 and 18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_ADR_CROSSWALK.md |
 | Requirements Traceability | 18_REQUIREMENT_TRACEABILITY/HISTORICAL_BATCH_01_REQUIREMENT_ID_CROSSWALK.md |
 
 ## Batch 01 source reconciliation

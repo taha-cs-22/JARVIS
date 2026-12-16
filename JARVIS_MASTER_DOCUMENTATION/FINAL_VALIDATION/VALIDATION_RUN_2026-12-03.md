@@ -1,7 +1,7 @@
 # Validation Run — 2026-12-03
 
 **Result:** Structural and selected-document checks passed; final release remains blocked by outstanding semantic and schema validation gates.  
-**Repository:** `taha-cs-22/JARVIS-Master-Blueprint`, private `main`.  
+**Repository at this checkpoint:** `taha-cs-22/JARVIS-Master-Blueprint`, private `main`. **Current status (2026-12-16):** the repository is intentionally public as `taha-cs-22/JARVIS` (rename pending); see ADR-0019 and `BASELINE_ACCEPTANCE_2026-12-16.md`. Historical checkpoints below are preserved as written.  
 **Initial verification basis tree SHA:** `c8aef8b40b96b2d903b9b413ea9a1f9df41a436d` (373-file checkpoint).  
 **Latest follow-up:** Batch 90, documentation branch `docs/adr-expansion-2026-12-03`; inventory and integrity checkpoints below are historical and the current verified baseline is 442 tracked files / 441 integrity entries.
 
@@ -10,7 +10,7 @@
 ## Structural inventory
 - 373 tracked Git blobs.
 - 27 canonical capability dossiers.
-- 18 current ADR files; separate crosswalk covers all 21 historical Batch 01 ADR decisions.
+- 18 current ADR files at this checkpoint (ADR-0019 subsequently added, for 19 current ADRs); separate crosswalk covers all 21 historical Batch 01 ADR decisions.
 - 43 historical Batch 01 `JARVIS-REQ-*` IDs mapped to current canonical specifications.
 - 12 principal district blueprints plus JVC-∞ Expansion Frontier (14 detailed district blueprint files).
 - 14 detailed building blueprint files and 87 canonical building registry entries.

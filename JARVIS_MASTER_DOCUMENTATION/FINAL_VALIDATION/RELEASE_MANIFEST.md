@@ -2,15 +2,15 @@
 
 <badge>NOT FINAL / NOT RELEASED</badge>
 
-**Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 442 tracked files (integrity inventory contains 441 entries and self-excludes itself). The integrity manifest matches the HEAD 85da87c tree; the 21-file repair edits require separate regeneration.
+**Repository:** `taha-cs-22/JARVIS` (public; rename pending). **Base branch:** `main`. **Baseline candidate:** `5f3987c` on `docs/baseline-acceptance-2026-12-16`. **Identity branch:** `docs/public-identity-adr-0019`. PR #1 remains Draft, unmerged and untouched.  
+**Current inventory at this manifest update:** B1 has 441 tracked files. The documentation manifest and Git blob integrity manifest still describe the prior 442/441 checkpoint; they are regenerated in Phase 3.
 
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
 ## Verified structural coverage
 - 27 capability dossiers.
-- 18 current ADRs, all with expanded decision records; all 21 historical Batch 01 ADR decisions have a crosswalk.
+- 19 current ADRs, all with expanded decision records; all 21 historical Batch 01 ADR decisions have a crosswalk. ADR-0019 is the unified public-repository and continuous-delivery decision; ADR-0015 is superseded for its private-visibility and documentation-only boundaries.
 - 43 historical Batch 01 `JARVIS-REQ-*` IDs mapped.
 - 12 district blueprints plus Expansion Frontier (14 detailed files).
 - 87 building registry entries, 14 grouped blueprint files, and a normalized 87/87 per-building decomposition register.
@@ -44,7 +44,7 @@
 This repository is a design/handoff specification, not evidence that all capabilities are implemented. No source-code changes, deployment, purchases, service activation, or policy/permission changes are authorized. The P3/host-security gate remains separate and must be cleared by explicit approval before resumption.
 
 ## Download route when ready
-The private repository's ZIP archive can be obtained from GitHub after signing in with an account that has access. Do not treat an archive download as a substitute for the live repository history.
+The public repository's ZIP archive can be downloaded from GitHub without authentication; GitHub does not offer archive downloads for private repositories without access. Do not treat an archive download as a substitute for the live repository history. No release archive is currently published or approved.
 
 ## Batch 56 provenance caveat
 

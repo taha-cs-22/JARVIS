@@ -1,12 +1,14 @@
 # OpenCode Read Order
 
+> **Current-status pointer (2026-12-16):** Repository identity is public `taha-cs-22/JARVIS` (rename pending) under ADR-0019; ADR-0015 is superseded for visibility, hosted identity, repository structure and documentation/schema/test CI. Baseline candidate B1 is `5f3987c`; started work must still stop at the gates below and at the host-security/P3 gate. Dated sections are historical checkpoints.
+
 This is a mandatory reading sequence, not a suggestion to skim filenames. Read the full documents and follow their references. When a file is marked summary/index, follow its linked detailed specification.
 
 ## 0 — Mandatory master handoff
 Read `OPENCODE_MASTER_HANDOFF.md` first, then this entire sequence. It summarizes the product invariants but does not replace subsystem specifications.
 
 ## 1 — Authority and product intent
-Root README; `00_START_HERE/README.md`; Documentation Index; Master Status; Documentation Rules; OpenCode Implementation Contract; Master Capability Registry; OpenCode First-Run Checklist; ADR-0001 through ADR-0018, plus historical 21-decision ADR crosswalk; Product Vision and Non-Negotiables; Product Requirements Detailed; Functional Requirements and Detailed Requirements; Non-Functional Requirements and Detailed Requirements; requirement traceability.
+Root README; `00_START_HERE/README.md`; Documentation Index; Master Status; Documentation Rules; OpenCode Implementation Contract; Master Capability Registry; OpenCode First-Run Checklist; ADR-0001 through ADR-0019, plus historical 21-decision ADR crosswalk; `AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md`; `FINAL_VALIDATION/BASELINE_ACCEPTANCE_2026-12-16.md`; Product Vision and Non-Negotiables; Product Requirements Detailed; Functional Requirements and Detailed Requirements; Non-Functional Requirements and Detailed Requirements; requirement traceability.
 
 ## 2 — Master architecture and experience
 System Context and External Actors; Master System Architecture; JARVIS Master Architecture — Detailed System Blueprint; Architecture Principles and Invariants; Service Ownership and System Boundaries; Cross-Capability Integration Matrix; Voice-First Conversational Experience; Assistant Identity/Persona/Voice Governance; Egyptian Arabic STT/TTS Evaluation; Optional Voice Identity and Speaker Recognition Privacy Design; Wake Word/Audio/Privacy Pipeline; Voice Runtime and Dialogue State Machine; Energy Core and Visual Interaction; Visual Presence and Idea Workspace; Desktop Workspaces and Navigation; Accessibility/Notifications/Presence; Universal Interface and Device Ecosystem. Treat the three visibility modes as locked and the three presentation forms as a separate adaptive layer.
@@ -144,3 +146,14 @@ Read `18_REQUIREMENT_TRACEABILITY/REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY
 ## Service/API/event contract traceability
 
 Read `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md` with `03_TECHNICAL_DATA_ARCHITECTURE/02_SERVICE_BOUNDARIES_AND_COMPONENT_CATALOG.md`, `20_API_EVENT_CONTRACTS_AND_FAILURE_SEMANTICS.md`, the event catalog and all relevant schemas. It maps 24 logical services to candidate building consumers but does not define concrete transport endpoints, producer/consumer event bindings or compatibility evidence. Resolve consumer gaps and exact contracts before implementation.
+
+
+## 2026-12-16 baseline and identity handoff
+
+Read these before using any earlier checkpoint as current:
+
+- `00_START_HERE/AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md` — records the duplicate directory-prefix and conflicting gate-sequence conflicts, the interim authority rule, and the requirement not to renumber or bulk-move anything without a separate owner decision.
+- `15_ARCHITECTURE_DECISIONS/ADR-0019-UNIFIED_PUBLIC_REPOSITORY_AND_CONTINUOUS_FEATURE_BRANCH_DELIVERY.md` — single public repository `taha-cs-22/JARVIS` (rename pending), continuous feature-branch delivery, review/CI requirements and owner-only merge authority.
+- `FINAL_VALIDATION/BASELINE_ACCEPTANCE_2026-12-16.md` — baseline candidate B1 (`5f3987c`), the Batch 67 exclusion rationale, evidence locations and explicit non-claims.
+
+Current non-claims: B1 is not a release, is not merged, is not pushed and is not implementation authorization. PR #1 remains untouched, Draft and unmerged. Gate 0 remains blocked, and WP-01 may not begin until Gate 0 passes, the baseline PR is reviewed and merged, and the owner explicitly authorizes implementation.

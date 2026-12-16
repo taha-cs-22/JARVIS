@@ -1,7 +1,17 @@
-# Master Status — 2026-12-05
+# Master Status — 2026-12-16
 
-**Repository:** Private, base branch `main`; current documentation work branch `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged). **Verified working-branch inventory:** 442 tracked files; 441 integrity entries (self-excluded); recursive tree not truncated.  
-**Status:** Detailed design baseline published. Registered Batch 01–08 historical source reconciliation is CLOSED; Batch 01–06 accounts for 2,407/2,407 distinct source blocks, and ten Batch 07–08 Markdown documents were manually content-reconciled. Independent repository validation and human release approval remain open; not released.
+**Repository:** Public `taha-cs-22/JARVIS` (rename pending; no second repository). **Base branch:** `main`. **Current baseline branch:** `docs/public-identity-adr-0019`, based on B1 `5f3987c`. **Inventory:** B1 has 441 tracked files; this Phase 2 branch has 444 before manifest regeneration. Manifest and integrity counts are restated after Phase 3 regeneration.  
+**Status:** Repaired documentation baseline candidate B1 accepted for preparation only. Batch 67 PR variant excluded by forward commit. ADR-0019 accepted; ADR-0015 superseded. Registered Batch 01–08 source reconciliation is CLOSED. Independent repository validation, CI, full Gate 0 clearance and human release approval remain open; not released.
+
+## 2026-12-16 baseline and identity update
+
+- Baseline candidate B1 is commit `5f3987cbb657c33cd004efd211af1e0649f57582` on `docs/baseline-acceptance-2026-12-16`, parent `cfb566d`, tree `6894c13`. It is 126 files and `+15,537/-661` against `main`, with 441 tracked files.
+- Batch 67 PR variant is excluded from B1 by a forward deletion commit. The original `73767d3` variant and PR-head `85da87c` variant remain in Git history and byte-for-byte in the external program evidence pack.
+- ADR-0019 establishes the single public repository identity `taha-cs-22/JARVIS`, continuous feature-branch delivery, review/CI requirements and owner-only merge authority. ADR-0015 is superseded for private visibility, hosted identity, repository structure and documentation/schema/test CI; its security and no-deployment boundaries remain in force.
+- `AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md` records duplicate numeric prefixes and conflicting gate sequences. No renumbering or roadmap selection is implied.
+- `DOCUMENTATION_MANIFEST.json` and the Git blob integrity manifest still describe the pre-exclusion 442-file checkpoint. Phase 3 regenerates them against B1/content-stable HEAD.
+- PR #1 remains open, Draft and unmerged at `85da87c`; it is untouched and is not the baseline delivery path. A new Draft PR supersedes it for review.
+- Gate 0 remains blocked. No implementation is authorized.
 
 ## Locked and approved product decisions
 - JARVIS is a local-first personal desktop intelligent operations platform, not a generic chatbot or web app.
@@ -40,7 +50,7 @@ Documentation work only. No source changes, deployment, dependency installation,
 A separate host security validation gate remains open following a reported security incident. Incident evidence is intentionally kept outside this documentation repository. Do not resume P3 or Windows Sandbox until the owner has reviewed the separate validation report and explicitly approved resumption.
 
 ## Remaining documentation validation
-Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; positive/negative JSON Schema instance fixtures (independent Draft 2020-12 meta-schema validation already passes 47/47); API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; OD-031 and OD-032 are closed by owner approval (2026-12-04 and 2026-12-05); reproducible release snapshot and human release approval. The Git blob integrity manifest matches the HEAD 85da87c 442-file tree (441 entries, self-excluded, zero missing/mismatched/unlisted); the 21-file repair edits require separate regeneration. Host security/P3 remains a separate blocked gate.
+Registered Batch 01–08 historical source reconciliation is CLOSED. Remaining gates are: per-building decomposition audit (OD-014); requirement-to-component/test/evidence traceability; positive/negative JSON Schema instance fixtures (independent Draft 2020-12 meta-schema validation already passes 47/47); API/event consumer compatibility and migration tests; full-repository link/anchor/ID/ownership/dependency-cycle/contradiction checks; licensed specialist references and held-out benchmarks; target-hardware measurements; OD-031 and OD-032 are closed by owner approval (2026-12-04 and 2026-12-05); reproducible release snapshot and human release approval. The Git blob integrity manifest still describes the `85da87c`/`cfb566d` 442-file checkpoint (441 entries, self-excluded); B1 has 441 tracked files and 440 expected entries, and regeneration is Phase 3 work. Host security/P3 remains a separate blocked gate.
 
 
 > **Historical checkpoint note:** Sections from “Batch 57” onward record dated batch checkpoints. Counts, OD status and schema-validation statements in those sections are as-of their stated checkpoint and are superseded by the current status above and the closure records in `FINAL_VALIDATION/`.
