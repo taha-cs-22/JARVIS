@@ -38,7 +38,7 @@ The first required file is [OPENCODE_MASTER_HANDOFF.md](OPENCODE_MASTER_HANDOFF.
 Read root README, then `00_START_HERE/README.md`, `MASTER_STATUS.md`, `DOCUMENTATION_RULES.md`, `OPENCODE_IMPLEMENTATION_CONTRACT.md`, `OPENCODE_READ_ORDER.md`, `MASTER_CAPABILITY_REGISTRY.md`, and all ADRs before implementation. Continue through subsystem specs, all 27 capability dossiers, contracts, tests and validation.
 
 ## Provenance
-Original Batch 01–08 archives are recorded in `90_SOURCE_ARCHIVES`. Authored integration documents are not claimed as verbatim archive copies. Batch 01–06 historical source-block accounting is closed at 2,407/2,407 blocks; 11 explicit Batch 02 owner decisions remain under OD-031/OD-032. Independent repository validation and human release approval remain open.
+Original Batch 01–08 archives are recorded in `90_SOURCE_ARCHIVES`. Authored integration documents are not claimed as verbatim archive copies. Batch 01–06 historical source-block accounting is closed at 2,407/2,407 blocks; OD-031 and OD-032 are CLOSED owner decisions (2026-12-04 and 2026-12-05), and all 592 Batch 02 blocks are resolved. Independent repository validation and human release approval remain open.
 
 
 ## Historical source provenance and reconciliation
@@ -69,7 +69,7 @@ The original Batch 01 index is retained as provenance in the Library archive. It
 
 ## Batch 01 source reconciliation
 
-Batch 01's 11 historical Markdown members contain 598 non-empty blocks. All 598 have explicit dispositions in Batch 61–71 reports. The original Batch 01 JSON manifest's 11 per-document path, byte-size, whitespace-word-count and SHA-256 entries were recomputed from the ZIP and matched 11/11. Batch 01–06 source-block accounting is complete at 2,407/2,407; 11 explicit Batch 02 owner decisions remain under OD-031/OD-032, and independent final-release validation remains open.
+Batch 01's 11 historical Markdown members contain 598 non-empty blocks. All 598 have explicit dispositions in Batch 61–71 reports. The original Batch 01 JSON manifest's 11 per-document path, byte-size, whitespace-word-count and SHA-256 entries were recomputed from the ZIP and matched 11/11. Batch 01–06 source-block accounting is complete at 2,407/2,407; OD-031 and OD-032 are CLOSED owner decisions (2026-12-04 and 2026-12-05), and independent final-release validation remains open.
 
 
 ## Digital Population
@@ -99,7 +99,7 @@ Read 03_CIVILIZATION_BLUEPRINT/EXPANSION_AND_WORLD_GATE_GOVERNANCE.md with the J
 
 ## Historical Batch 02 source reconciliation closure
 
-The original Batch 02 Documentation Index and JSON manifest were reconciled in Batch 85. All 11 non-empty index blocks have explicit dispositions. The original Batch_02_MANIFEST.json was verified 13/13 for listed source paths and whitespace word counts. All 592 Batch 02 source blocks now have explicit dispositions (581 resolved; 11 owner-decision items remain under OD-031/OD-032). See BATCH_COMPLETION_REPORTS/BATCH_85_BATCH02_DOCUMENTATION_INDEX_AND_MANIFEST_RECONCILIATION.md. The current canonical index and OPENCODE_READ_ORDER.md supersede the historical navigation list for current work.
+The original Batch 02 Documentation Index and JSON manifest were reconciled in Batch 85. All 11 non-empty index blocks have explicit dispositions. The original Batch_02_MANIFEST.json was verified 13/13 for listed source paths and whitespace word counts. All 592 Batch 02 source blocks now have explicit dispositions (592/592 resolved; OD-031 and OD-032 are CLOSED by owner approval on 2026-12-04 and 2026-12-05). See BATCH_COMPLETION_REPORTS/BATCH_85_BATCH02_DOCUMENTATION_INDEX_AND_MANIFEST_RECONCILIATION.md. The current canonical index and OPENCODE_READ_ORDER.md supersede the historical navigation list for current work.
 
 
 ## Historical Batch 03 source reconciliation closure
@@ -117,13 +117,13 @@ The distinct Batch 03 cumulative-archive version of the historical Documentation
 - Batch 05 Security, Governance and Reliability: 281/281 source blocks dispositioned (Batch 88).
 - Batch 06 Infrastructure, Deployment and Resource Architecture: 220/220 source blocks dispositioned (Batch 89).
 - Batch 01–06 total: 2,407/2,407 distinct non-empty source blocks accounted for, matching the deduplicated source inventory baseline.
-- Eleven explicit Batch 02 owner decisions remain open under OD-031/OD-032; these are tracked decisions, not unaccounted source blocks.
+- The eleven Batch 02 owner-decision items were resolved by the owner closures of OD-031 (2026-12-04) and OD-032 (2026-12-05); they are tracked decisions, not unaccounted source blocks.
 - Independent repository validation and human release approval remain open.
 
 
 ## Batch 90 — historical source closure and final validation handoff
 
-The registered Batch 01–08 historical source set has completed source-to-canonical reconciliation. Read `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md` for the consolidated source-block totals, bounded JSON Schema/navigation checks, Git integrity evidence and remaining release gates. Batch 03's distinct 13-block Documentation Index version is documented in `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md`. Eleven Batch 02 owner decisions remain open under OD-031/OD-032. Continue independent final validation; do not repeat completed source reconciliation or silently resolve those decisions. See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md` and `00_START_HERE/OPENCODE_READ_ORDER.md`.
+The registered Batch 01–08 historical source set has completed source-to-canonical reconciliation. Read `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md` for the consolidated source-block totals, bounded JSON Schema/navigation checks, Git integrity evidence and remaining release gates. Batch 03's distinct 13-block Documentation Index version is documented in `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md`. The eleven Batch 02 owner-decision items are resolved (OD-031 and OD-032 are CLOSED). Continue independent final validation; do not repeat completed source reconciliation or silently reopen those decisions. See `FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md` and `00_START_HERE/OPENCODE_READ_ORDER.md`.
 
 
 ## Building Decomposition Register
@@ -191,4 +191,4 @@ Together with the normalized register and lifecycle standard, these provide the 
 
 ## Service contract and consumer traceability
 
-- `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md` — 24 logical services mapped to candidate City building consumers; 326 candidate service mentions; SVC-SKL and SVC-WFL have no current building consumer mapping. Logical only; no endpoints or compatibility tests asserted.
+- `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md` — 24 logical services mapped to candidate City building consumers; 337 candidate service/building links; SVC-SKL and SVC-WFL have no current building consumer mapping. Logical only; no endpoints or compatibility tests asserted.

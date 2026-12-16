@@ -1,13 +1,15 @@
-## 2026-12-04 — Batch 02 owner-decision accounting after OD-031 closure
+> **Current-status pointer (2026-12-05):** Entries dated on or before 2026-12-04 are historical checkpoints. OD-031 was CLOSED on 2026-12-04 and OD-032 was CLOSED on 2026-12-05; Batch 02 is 592/592 resolved.
+
+## 2026-12-04 — Batch 02 owner-decision accounting after OD-031 closure (historical checkpoint)
 - Owner approval closes OD-031 and resolves eight source blocks: two from Batch 72 and six from Batch 74.
-- Batch 02 remains 592/592 dispositioned; current disposition is 589 resolved and three still open under OD-032.
+- At this 2026-12-04 checkpoint, Batch 02 was 592/592 dispositioned; 589 resolved and three still open under OD-032. OD-032 was subsequently CLOSED on 2026-12-05, making Batch 02 592/592 resolved.
 - Historical batch reports preserve their original status at the time of authoring; current state is maintained in the decision register, Master Status and release records.
 
 ## 2026-12-04 — Owner decision closure: OD-031
 - Recorded the owner's approval that JVC-00 Central Citadel is the Central Hub outside the 12 principal districts; JVC-01..JVC-12 are the 12 principal districts; JVC-∞ remains a separate Expansion Frontier.
 - Closed OD-031 in the decision register and updated the current canonical city master blueprint, district directory, building decomposition audit, Master Status and release gate record.
 - Preserved all existing IDs, historical source wording and registry entries. No renumbering, deletion, migration, implementation or release approval was performed.
-- OD-032 remains OPEN as a separate owner decision.
+- At this 2026-12-04 checkpoint, OD-032 remained OPEN as a separate owner decision; it was subsequently CLOSED by owner approval on 2026-12-05 (Option A).
 
 ## 2026-12-04 — 87-building decomposition audit
 - Added `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` after reviewing the building standard, 87-entry catalog and all 14 grouped blueprint files.
@@ -546,7 +548,7 @@ Historical Batch 01–08 archives were located and hashed in the user's Library.
 
 
 ## 2026-12-05 — Service/API/event consumer traceability
-- Added `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md` mapping 24 logical service catalog entries to candidate City building consumers (326 candidate mentions).
+- Added `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md` mapping 24 logical service catalog entries to candidate City building consumers (initial count: 326 candidate mentions; later regenerated to 337 links — see the 2026-12-05 regeneration entry below).
 - Explicitly identified SVC-SKL and SVC-WFL as having no current building consumer mapping.
 - Documented missing concrete transport/endpoint, event producer-consumer, auth, idempotency/retry/cancel, health/freshness, compatibility and migration details.
 - Updated OD-017, Documentation Index, OpenCode Read Order, validation checklist, completeness/release records and Master Status. No endpoints, runtime bindings or compatibility-test passes were invented.

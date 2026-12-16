@@ -14,7 +14,7 @@
 | OD-010 | Host security validation and P3 gate | Blocked pending separate read-only validation review | Review the separate host validation report; keep incident evidence outside this repository; require explicit approval before P3/Sandbox resumption |
 | OD-011 | P3 final acceptance | Incomplete | Exact acceptance report after safety gate |
 | OD-012 | Implementation sequence | Design only | Separate implementation approval |
-| OD-013 | Machine-readable schemas | 47 schemas published; 47/47 JSON parse and declare Draft 2020-12 | Meta-schema validation, internal reference resolution, instance fixtures, cross-field invariants and migration tests |
+| OD-013 | Machine-readable schemas | 47 schemas published; 47/47 JSON parse and declare Draft 2020-12; 47/47 passed independent Draft 2020-12 meta-schema validation | Positive/negative instance fixtures, `$ref` resolution, cross-field invariants, compatibility, migration and runtime-enforcement tests |
 | OD-014 | Per-building capability decomposition | **OPEN — structured design normalization in progress** | 87/87 catalog IDs/source sections map to normalized records. Added 87-row candidate service ownership, data/access, qualitative resource, failure/recovery and stewardship/workforce baselines. Facility inventory: 19 source-explicit Facilities lists; 68 additional conceptual facility decompositions proposed. Still requires owner/architecture confirmation, authoritative service IDs/contracts, facility IDs/interfaces, field-level data maps/permissions, measured budgets, typed dependencies, health/recovery sources, accessibility and acceptance evidence. All bindings remain CONCEPTUAL_ONLY; no operational readiness claimed. See `BUILDING_DECOMPOSITION_AUDIT.md` and the 87-building baseline and facility-decomposition documents. |
 | OD-015 | Specialist references and benchmark fixtures | Pending | Curate licensed/consented references and held-out datasets |
 | OD-016 | Final cross-document validation | Pending | Run link, ID, dependency, and consistency checks |
@@ -44,10 +44,10 @@
 OD-002 is closed for the registered historical Batch 01–08 source set. OD-031 is closed by owner approval on 2026-12-04; OD-032 is closed by owner approval on 2026-12-05. Technology-selection decisions, host security/P3 gates and independent final repository validation remain separate.
 
 
-## Finalization audit addendum — 2026-12-04
+## Finalization audit addendum — 2026-12-04 (historical checkpoint)
 
-### Verified on the current working branch
-- Recursive Git tree: 430 tracked files; not truncated.
+### Verified on the working branch at this checkpoint
+- Recursive Git tree at this 2026-12-04 checkpoint: 430 tracked files; not truncated. The current inventory is 442 tracked files / 441 integrity entries. Historical inventory checkpoints (373, 429, 430, 438) are as-of-time snapshots; later updates supersede them.
 - Structural counts: 27 capability dossiers, 87 building registry entries, 14 grouped building-blueprint files, 47 JSON Schemas, six domain playbooks and six tool catalogs.
 - All 27 capability dossiers were inspected at heading/structure level; each contains a dedicated Acceptance section. This does not establish implementation or test completion.
 - All 14 grouped building-blueprint files were inspected. Coverage is uneven: several districts provide per-building purpose/controls/acceptance prose, while a number of entries omit mandatory standard fields such as accountable owner, explicit facilities/interfaces, data classes/permissions, resource envelope, dependencies, lifecycle/health source and failure/recovery behavior. OD-014 remains OPEN.
@@ -55,11 +55,11 @@ OD-002 is closed for the registered historical Batch 01–08 source set. OD-031 
 - Traceability baseline contains 35 REQ rows with design mapping and verification descriptions; component IDs, exact test IDs, evidence artifact references and human acceptance are not complete.
 - The top-level Master Status inconsistency about Batch 06 / historical reconciliation was corrected. Registered Batch 01–08 source reconciliation remains closed; this does not close independent validation.
 
-### Not run / not proven by this audit
+### Not run / not proven by this 2026-12-04 audit
 - Full-repository Markdown link and anchor validation.
 - Global uniqueness and cross-reference checks for every requirement, capability, district, neighborhood, building, facility, service and event ID.
 - Complete dependency-cycle, duplicate authoritative ownership, semantic contradiction and authority-boundary scan.
-- Official JSON Schema Draft 2020-12 meta-schema validation; positive/negative instances; cross-field, policy, compatibility and migration tests.
+- Official JSON Schema Draft 2020-12 meta-schema validation (subsequently passed independently 47/47); positive/negative instances; cross-field, policy, compatibility and migration tests.
 - API/event consumer compatibility and migration tests.
 - Per-building completion against every mandatory standard field.
 - Licensed reference-by-reference verification and held-out benchmark execution.

@@ -1,6 +1,7 @@
 # Batch 01–06 Source Inventory Baseline
 
-**Status:** Archive and source inventory verified. Batch 01–06 source-block accounting is closed at 2,407/2,407 distinct blocks; 11 explicit Batch 02 owner decisions remain under OD-031/OD-032. Independent repository validation and human release approval remain pending.  
+**Status:** Archive and source inventory verified. Batch 01–06 source-block accounting is closed at 2,407/2,407 distinct blocks; the eleven Batch 02 owner-decision items are resolved, with OD-031 and OD-032 CLOSED by owner approval on 2026-12-04 and 2026-12-05. Independent repository validation and human release approval remain pending.
+
 **Prepared:** 2026-12-03  
 **Working branch:** `docs/adr-expansion-2026-12-03`
 
@@ -89,6 +90,6 @@ Batch 01 is closed for source paragraph reconciliation. This does not close Batc
 
 ## Batch 90 — distinct Batch 03 Documentation Index version closure
 
-The 78 byte-distinct Markdown source members in the verified Batch 01–06 inventory contain 2,407 non-empty blocks. The per-batch block totals are Batch 01: 598; Batch 02: 592; Batch 03: 311; Batch 04: 405; Batch 05: 281; Batch 06: 220. Batch 03's 311 consists of 298 blocks across its ten new voice/experience specifications plus 13 blocks in its distinct updated Documentation Index version. The latter is explicitly reconciled in BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md. Therefore all 2,407/2,407 Batch 01–06 distinct source blocks have explicit dispositions. Eleven owner decisions under OD-031/OD-032 remain open, but no source block is unaccounted for.
+The 78 byte-distinct Markdown source members in the verified Batch 01–06 inventory contain 2,407 non-empty blocks. The per-batch block totals are Batch 01: 598; Batch 02: 592; Batch 03: 311; Batch 04: 405; Batch 05: 281; Batch 06: 220. Batch 03's 311 consists of 298 blocks across its ten new voice/experience specifications plus 13 blocks in its distinct updated Documentation Index version. The latter is explicitly reconciled in BATCH_COMPLETION_REPORTS/BATCH_90_BATCH03_DOCUMENTATION_INDEX_VERSION_RECONCILIATION.md. Therefore all 2,407/2,407 Batch 01–06 distinct source blocks have explicit dispositions. The eleven Batch 02 owner-decision items are resolved (OD-031 and OD-032 are CLOSED), so no source block is unaccounted for.
 
-The next work is independent repository validation (full link/anchor, identifier, traceability, dependency-cycle and contradiction scans; formal schema and instance tests; API/event consumer compatibility; benchmark/license/consent evidence; reproducible release snapshot; human review). This does not authorize implementation or deployment.
+The next work is independent repository validation (full link/anchor, identifier, traceability, dependency-cycle and contradiction scans; independent Draft 2020-12 meta-schema validation has passed 47/47, while instance and compatibility tests remain pending; API/event consumer compatibility; benchmark/license/consent evidence; reproducible release snapshot; human review). This does not authorize implementation or deployment.

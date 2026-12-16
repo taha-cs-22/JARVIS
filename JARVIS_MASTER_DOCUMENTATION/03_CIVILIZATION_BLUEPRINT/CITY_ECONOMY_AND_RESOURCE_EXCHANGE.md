@@ -1,6 +1,7 @@
 # City Economy and Resource Exchange
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None.  
+**Status:** DESIGN CANDIDATE — no specific owner approval record is cited for this document. **Implementation authorization:** None.
+
 **Authority:** Resource Manager, Resource Scheduler, Model Gateway, Storage/Network services and Policy/Approval Control Plane.  
 **City role:** Accounting projection, capacity visibility and governed resource-request interface; never a source of capacity or spending authority.
 

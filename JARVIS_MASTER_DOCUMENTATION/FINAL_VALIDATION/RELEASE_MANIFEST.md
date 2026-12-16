@@ -3,7 +3,8 @@
 <badge>NOT FINAL / NOT RELEASED</badge>
 
 **Repository:** `taha-cs-22/JARVIS-Master-Blueprint` (private). **Base branch:** `main`. **Documentation branch:** `docs/adr-expansion-2026-12-03` (PR #1 Draft, unmerged).  
-**Current inventory at this manifest update:** 442 tracked files (integrity inventory contains 441 entries and self-excludes itself).  
+**Current inventory at this manifest update:** 442 tracked files (integrity inventory contains 441 entries and self-excludes itself). The integrity manifest matches the HEAD 85da87c tree; the 21-file repair edits require separate regeneration.
+
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
 
@@ -29,7 +30,7 @@
 ## Required before final release
 1. OD-031 is CLOSED by owner approval on 2026-12-04 (JVC-00 Central Hub outside the 12 principal districts JVC-01..JVC-12; JVC-∞ separate Expansion Frontier). OD-032 is CLOSED by owner approval on 2026-12-05 (Option A); preserve all existing IDs and no-renumber/no-migration constraints. Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions and the ten Batch 07–08 Markdown source documents were manually content-reconciled; byte identity is not claimed. Batch 01 is closed (598/598); Batch 02 source accounting is closed (592/592 blocks dispositioned; current disposition 592 resolved, zero remain under OD-032; eight former OD-031 blocks resolved by owner approval on 2026-12-04); Batch 03 source accounting is closed (311/311 distinct blocks: 298 new specifications plus 13-block index version; manifest 10/10 verified); Batch 04 source accounting is closed (405/405); Batch 05 source accounting is closed (281/281 blocks dispositioned; manifest 12/12 verified); Batch 06 source accounting is closed (220/220 blocks dispositioned; manifest 16/16 verified).
 2. Full Markdown link/path/anchor validation across the repository.
-3. JSON Schema meta-schema validation, internal `$ref` resolution, positive/negative instance fixtures and migration tests.
+3. Independent Draft 2020-12 meta-schema validation passed 47/47; positive/negative instance fixtures, `$ref` resolution, cross-field/business-rule checks and migration tests remain pending.
 4. API/event contract consumer compatibility and migration verification.
 5. Full dependency-cycle, duplicate ownership, ID/reference and contradiction review.
 6. Specialist reference/benchmark fixture completion and license/consent review.
@@ -47,14 +48,16 @@ The private repository's ZIP archive can be obtained from GitHub after signing i
 
 ## Batch 56 provenance caveat
 
-All ten registered ZIP copies passed archive-level size/SHA-256/entry-count verification. All ten checked Batch 07–08 Markdown files have Git blob hashes different from their original ZIP members, but manual full-text comparison confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation for these ten documents is complete; byte identity is not claimed. Paragraph-level reconciliation for Batch 01–06 and other historical material remains a release blocker. Original ZIP archives remain the historical evidence.
+All ten registered ZIP copies passed archive-level size/SHA-256/entry-count verification. All ten checked Batch 07–08 Markdown files have Git blob hashes different from their original ZIP members, but manual full-text comparison confirmed substantive content preservation; observed differences are Markdown formatting/serialization only. Content reconciliation for these ten documents is complete; byte identity is not claimed. At this historical Batch 56 checkpoint, paragraph-level reconciliation for Batch 01–06 and other historical material remained a release blocker; the registered Batch 01–08 source reconciliation was subsequently completed (see later closure records). Original ZIP archives remain the historical evidence.
+
+**Historical milestone note:** The dated Batch 56–90 sections below retain their original as-of-time progress counts and status statements as provenance. Current status is maintained in the top summary, the later closure records, and the Open Decisions Register; the registered Batch 01–08 source reconciliation is closed and OD-031/OD-032 are CLOSED (2026-12-04 and 2026-12-05). Independent validation, positive/negative instance fixtures, compatibility/migration tests and human release approval remain open.
 
 ## Batch 56 bounded validation evidence
 
-- All 47 registered JSON Schemas were fetched and parsed; all declare Draft 2020-12, have unique non-empty IDs, contain no reference keywords, and pass basic recursive type/enum/required-properties/pattern checks. This is not formal meta-schema validation.
+- All 47 registered JSON Schemas were fetched and parsed; all declare Draft 2020-12, have unique non-empty IDs, contain no reference keywords, and pass basic recursive type/enum/required-properties/pattern checks. This historical batch check was not meta-schema validation; independent Draft 2020-12 meta-schema validation subsequently passed 47/47.
 - Four expanded ADRs have 14/14 direct document targets resolving on the working branch.
 - Ten Batch 07–08 source Markdown documents were manually compared with original ZIP members; substantive content is preserved, with formatting/serialization differences only. Byte identity is not claimed.
-- Remaining release gates include formal schema meta-validation and positive/negative fixtures, full repository link/anchor/ID/dependency/contradiction analysis, Batch 01–06 source reconciliation, API/event compatibility, specialist benchmark fixtures, final integrity snapshot and human release approval.
+- Remaining release gates include positive/negative instance fixtures and business-rule checks, full repository link/anchor/ID/dependency/contradiction analysis, API/event compatibility, specialist benchmark fixtures, final integrity snapshot and human release approval. At this Batch 56 checkpoint, Batch 01–06 historical source reconciliation was still open; it was subsequently closed.
 
 
 ## Batch 57 source inventory update
@@ -219,50 +222,50 @@ All 281 non-empty blocks across the 12 new Batch 05 Security, Governance and Rel
 
 ## Batch 89 — Batch 06 source-accounting closure
 
-All 220 non-empty blocks across the 16 new Batch 06 Infrastructure, Deployment and Resource Architecture source documents have explicit canonical dispositions. The cumulative archive identity is 105,405 bytes, 45 entries and the registered SHA-256; all 16 new paths are present. The manifest's 10,140 regex-style word count and historical inventory's 10,898 whitespace-delimited word count are both reproduced. Batch 06 source accounting is closed with zero unaccounted blocks. Batch 01–06 source-block accounting is closed; OD-032 owner decision, independent repository validation and human release approval remain open; OD-031 was closed by owner approval on 2026-12-04. This is not final release approval or implementation authorization.
+All 220 non-empty blocks across the 16 new Batch 06 Infrastructure, Deployment and Resource Architecture source documents have explicit canonical dispositions. The cumulative archive identity is 105,405 bytes, 45 entries and the registered SHA-256; all 16 new paths are present. The manifest's 10,140 regex-style word count and historical inventory's 10,898 whitespace-delimited word count are both reproduced. Batch 06 source accounting is closed with zero unaccounted blocks. Batch 01–06 source-block accounting is closed. At this historical Batch 89 checkpoint OD-032 remained listed as an open owner decision; it was subsequently CLOSED by owner approval on 2026-12-05 (Option A), resolving the three remaining Batch 02 blocks. OD-031 was closed on 2026-12-04. Independent repository validation and human release approval remain open. This is not final release approval or implementation authorization.
 
 
-## Batch 90 — Registered Batch 01–08 source reconciliation closure
+## Historical Batch 90 — Registered Batch 01–08 source reconciliation closure
 
-All registered Batch 01–08 source material has documented source-to-canonical disposition. Batch 01–06 block totals and archive/manifest verification are recorded in their completion reports; the ten Batch 07–08 Markdown source documents were manually compared in full, with substantive content preserved and formatting/serialization differences only. Byte identity is not claimed. OD-032 remains open for three source blocks; OD-031 was closed by owner approval on 2026-12-04. Full repository link/schema/contract/consistency validation and human release approval remain outstanding.
-
-
-## Batch 90 — Batch 03 Documentation Index version closure
-
-The distinct updated Batch 03 Documentation Index source member contains 13 non-empty blocks; all 13 have explicit dispositions in the Batch 90 report. Together with the ten new Batch 03 specifications (298 blocks, Batch 86), Batch 03 totals 311/311 distinct source blocks. Batch 01–06 totals 2,407/2,407 distinct blocks, matching the deduplicated source inventory. Eleven Batch 02 owner decisions remain open under OD-031/OD-032. Independent repository validation and human release approval remain outstanding.
+All registered Batch 01–08 source material has documented source-to-canonical disposition. Batch 01–06 block totals and archive/manifest verification are recorded in their completion reports; the ten Batch 07–08 Markdown source documents were manually compared in full, with substantive content preserved and formatting/serialization differences only. Byte identity is not claimed. At this Batch 90 checkpoint OD-032 remained listed as open for three source blocks and OD-031 had been closed on 2026-12-04; OD-032 was subsequently CLOSED by owner approval on 2026-12-05, resolving the three blocks. Full repository link/schema/contract/consistency validation and human release approval remain outstanding.
 
 
-## Batch 90 — Batch 03 distinct Documentation Index version
+## Historical Batch 90 — Batch 03 Documentation Index version closure
 
-The Batch 03 cumulative archive contains a distinct 13-block Documentation Index version. All 13 blocks have explicit dispositions in the Batch 90 supplemental report. Batch 03 totals 311/311 distinct source blocks (298 new specifications + 13 index blocks); Batch 01–06 totals 2,407/2,407, matching the deduplicated source inventory. OD-032 (three source blocks) and independent final validation remain open; OD-031 was closed by owner approval on 2026-12-04.
+The distinct updated Batch 03 Documentation Index source member contains 13 non-empty blocks; all 13 have explicit dispositions in the Batch 90 report. Together with the ten new Batch 03 specifications (298 blocks, Batch 86), Batch 03 totals 311/311 distinct source blocks. Batch 01–06 totals 2,407/2,407 distinct blocks, matching the deduplicated source inventory. At this historical Batch 90 checkpoint, eleven Batch 02 owner decisions were tracked under OD-031/OD-032; both decisions are now CLOSED (2026-12-04 and 2026-12-05) and Batch 02 is 592/592 resolved. Independent repository validation and human release approval remain outstanding.
+
+
+## Historical Batch 90 — Batch 03 distinct Documentation Index version
+
+The Batch 03 cumulative archive contains a distinct 13-block Documentation Index version. All 13 blocks have explicit dispositions in the Batch 90 supplemental report. Batch 03 totals 311/311 distinct source blocks (298 new specifications + 13 index blocks); Batch 01–06 totals 2,407/2,407, matching the deduplicated source inventory. At this checkpoint OD-032 remained listed as open for the three source blocks; it was subsequently CLOSED by owner approval on 2026-12-05 (Option A), so Batch 02 is 592/592 resolved. OD-031 was closed on 2026-12-04. Independent final validation remains open.
 
 
 ## Batch 90 — Selected static validation evidence
 
-The 47 JSON Schema files were re-fetched and statically inspected: 47/47 parse as JSON, all declare Draft 2020-12, all top-level $id values are unique/non-empty, no $ref-family keywords are present, 59 required arrays resolve to properties, 66 enum arrays are non-empty and 24 regex patterns compile. Seven key navigation documents had zero missing local relative file/directory targets. These bounded checks do not replace official meta-schema validation, instance fixtures or a full-repository link/anchor scan.
+The 47 JSON Schema files were re-fetched and statically inspected: 47/47 parse as JSON, all declare Draft 2020-12, all top-level $id values are unique/non-empty, no $ref-family keywords are present, 59 required arrays resolve to properties, 66 enum arrays are non-empty and 24 regex patterns compile. Seven key navigation documents had zero missing local relative file/directory targets. These bounded checks do not replace independent Draft 2020-12 meta-schema validation (subsequently passed 47/47), positive/negative instance fixtures, cross-field/business-rule or compatibility tests, or a full-repository link/anchor scan.
 
 
 ## Consolidated Batch 01–08 source closure record
 
-See BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_CLOSURE.md for the consolidated source totals, evidence, open owner decisions and remaining independent release gates. This report closes historical source reconciliation only; final release remains blocked pending the listed validation and human approval gates.
+See BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_CLOSURE.md for the consolidated source totals, evidence, former owner-decision items and remaining independent release gates. This report closes historical source reconciliation only; final release remains blocked pending the listed validation and human approval gates. OD-031 and OD-032 were subsequently CLOSED by owner approval (2026-12-04 and 2026-12-05).
 
 
-## Batch 90 — Consolidated evidence and current inventory
+## Historical Batch 90 — Consolidated evidence and inventory
 
-The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md` records registered Batch 01–08 source reconciliation closure, the 47-schema bounded structural inspection, the seven-document navigation smoke check and current integrity evidence. The OpenCode Read Order now points to independent final validation rather than repeating closed historical reconciliation. Current inventory after the report and navigation update: 429 tracked files; 428 integrity entries (manifest self-excluded). PR #1 remains Draft and unmerged; final release approval remains absent.
+The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_RECONCILIATION_AND_FINAL_STATIC_CHECKS.md` records registered Batch 01–08 source reconciliation closure, the 47-schema bounded structural inspection, the seven-document navigation smoke check and integrity evidence at that checkpoint. The OpenCode Read Order now points to independent final validation rather than repeating closed historical reconciliation. Inventory at that historical checkpoint: 429 tracked files; 428 integrity entries (manifest self-excluded). The current inventory is 442 tracked files / 441 integrity entries. PR #1 remains Draft and unmerged; final release approval remains absent.
 
 
-## Current finalization audit — 2026-12-04
+## Finalization audit — 2026-12-04 (historical checkpoint)
 
-- Current working branch: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged.
-- Recursive Git tree: 430 tracked files, not truncated. The integrity manifest was refreshed for this 430-file tree and contains 429 entries (self-excluded); the post-refresh comparison reports zero missing, zero mismatched and zero unlisted files.
+- Working branch at this 2026-12-04 checkpoint: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged.
+- Recursive Git tree at this checkpoint: 430 tracked files, not truncated. The integrity manifest was refreshed for that 430-file tree and contained 429 entries (self-excluded); the post-refresh comparison reported zero missing, zero mismatched and zero unlisted files. The current inventory is 442 tracked files / 441 integrity entries.
 - Registered Batch 01–08 historical source reconciliation is closed. No additional historical source import or repeated reconciliation is required for the registered set.
 - The 27 capability dossiers have acceptance sections; this is design-level structural coverage, not implementation evidence.
 - The 87 building entries are represented in 14 grouped blueprint files. The grouped documents do not consistently satisfy every mandatory per-building field; OD-014 remains open.
 - Requirement traceability remains design-level; component/test/evidence/human-acceptance links are incomplete.
-- JSON Schema formal meta-validation and instance/compatibility fixtures remain pending; API/event consumer compatibility remains pending.
+- Independent Draft 2020-12 meta-schema validation subsequently passed 47/47; positive/negative instance fixtures, cross-field/business-rule checks, compatibility/migration tests and API/event consumer compatibility remain pending.
 - Full-repository link/anchor, global ID, ownership, dependency-cycle and semantic contradiction scans remain pending.
-- Licensed domain-reference records, held-out benchmark fixtures, target-hardware performance evidence, OD-032 owner decision and human release approval remain outstanding; OD-031 was closed by owner approval on 2026-12-04.
+- Licensed domain-reference records, held-out benchmark fixtures, target-hardware performance evidence, OD-014 and human release approval remain outstanding. OD-031 and OD-032 are CLOSED (2026-12-04 and 2026-12-05).
 - No implementation, host remediation, P3/Sandbox, provider adoption, purchase, deployment, or permission/policy change was performed or authorized.
 
 **Current disposition: NOT FINAL / NOT RELEASED.** This manifest is a release gate record, not a release declaration.
@@ -270,18 +273,18 @@ The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_REC
 
 ## Owner decision closure — OD-031 (2026-12-04)
 
-The owner approved the canonical district-count interpretation: **JVC-00 Central Citadel is the Central Hub and is not counted among the 12 principal districts; JVC-01 through JVC-12 are the 12 principal districts; JVC-∞ / Expansion Frontier is a separate expansion domain.** All existing IDs and historical source records remain unchanged. No renumbering, deletion, migration or implementation authorization follows from this decision. OD-031 is CLOSED; OD-032 remains OPEN. This is not final release approval.
+The owner approved the canonical district-count interpretation: **JVC-00 Central Citadel is the Central Hub and is not counted among the 12 principal districts; JVC-01 through JVC-12 are the 12 principal districts; JVC-∞ / Expansion Frontier is a separate expansion domain.** All existing IDs and historical source records remain unchanged. No renumbering, deletion, migration or implementation authorization follows from this decision. OD-031 is CLOSED; at this 2026-12-04 closure checkpoint OD-032 remained OPEN (subsequently CLOSED on 2026-12-05). This is not final release approval.
 
 
-## Batch 02 disposition update after OD-031 closure — 2026-12-04
-The owner decision resolves eight previously open district-count source blocks: two in Batch 72 and six in Batch 74. Cumulative Batch 02 accounting remains 592/592 blocks dispositioned; current disposition is **589 resolved, three remaining under OD-032**. Historical batch reports retain their original contemporaneous status as provenance. No source blocks are unaccounted for, and no IDs were changed.
+## Batch 02 disposition update after OD-031 closure — 2026-12-04 (historical checkpoint)
+The owner decision resolves eight previously open district-count source blocks: two in Batch 72 and six in Batch 74. Cumulative Batch 02 accounting remains 592/592 blocks dispositioned. At this 2026-12-04 checkpoint the disposition was **589 resolved, three remaining under OD-032**; OD-032 was subsequently CLOSED by owner approval on 2026-12-05 (Option A), and Batch 02 is now 592/592 resolved. Historical batch reports retain their original contemporaneous status as provenance. No source blocks are unaccounted for, and no IDs were changed.
 
 
-## Latest decomposition and owner-decision checkpoint — 2026-12-04
+## Historical decomposition and owner-decision checkpoint — 2026-12-04
 - The normalized register contains 87/87 source-backed records; no catalog IDs changed.
 - Per-building operational completeness is not certified: owner/service/data/resource/dependency/health/test fields retain explicit unresolved markers; all bindings remain `CONCEPTUAL_ONLY`. OD-014 remains OPEN.
-- OD-032 remains OPEN pending the owner decision in `OD-032_OWNER_DECISION_BRIEF.md`. Recommended option: preserve district-scoped canonical IDs and represent spatial hierarchy as separate navigation paths; historical nested identifiers may be verified aliases only.
-- Current inventory: 442 tracked Git blobs, 441 integrity entries (self-excluded), recursive tree not truncated; comparison reports zero missing, mismatched or extra entries.
+- At this 2026-12-04 checkpoint OD-032 remained OPEN pending the owner decision in `OD-032_OWNER_DECISION_BRIEF.md`; the recommended option was to preserve district-scoped canonical IDs and represent spatial hierarchy as separate navigation paths, with historical nested identifiers accepted as verified aliases only after individual checks. OD-032 was subsequently CLOSED by owner approval of Option A on 2026-12-05; the binding rule is recorded in `OD-032_DECISION_RECORD.md` and no migration occurred.
+- Inventory at this checkpoint: 442 tracked Git blobs, 441 integrity entries (self-excluded), recursive tree not truncated; comparison reported zero missing, mismatched or extra entries. The current inventory remains 442 tracked files / 441 integrity entries; the integrity manifest is refreshed separately.
 - PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 
@@ -296,7 +299,7 @@ OD-014 remains OPEN. The 87/87 record register is source-backed design coverage 
 
 The normalized 87/87 building register is now supplemented by five complete 87-row design baselines: (1) candidate service ownership crosswalk; (2) proposed data-classification/access boundaries; (3) qualitative resource/admission profiles; (4) failure/recovery response profiles; and (5) stewardship/workforce role candidates. The crosswalk explicitly records service-catalog gaps. These additions improve design completeness but are not owner-approved runtime bindings, enforced ACLs, measured budgets, staffed teams, live health contracts or test evidence. **OD-014 remains OPEN.**
 
-Current inventory checkpoint before the final integrity-manifest self-excluded refresh: 438 tracked files. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED.
+Historical inventory checkpoint before the final 2026-12-05 integrity-manifest self-excluded refresh: 438 tracked files. PR #1 remains Draft and unmerged. Release remains NOT FINAL / NOT RELEASED. The later and current verified baseline inventory is 442 tracked files with 441 integrity entries (self-excluded).
 
 
 ## Facility enumeration update — 2026-12-05

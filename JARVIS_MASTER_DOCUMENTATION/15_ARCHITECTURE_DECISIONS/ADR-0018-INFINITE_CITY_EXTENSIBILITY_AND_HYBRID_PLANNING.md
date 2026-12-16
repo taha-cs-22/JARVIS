@@ -33,21 +33,10 @@ The default City hierarchy is:
 
 Not every specialist world must be embedded as a conventional district. A world may be connected through the World Network while preserving its own internal hierarchy. Cross-world links are typed relationships, not ownership transfer.
 
-The approved primary districts remain:
-- JVC-00 Central Citadel
-- JVC-01 Intelligence District
-- JVC-02 Creation District
-- JVC-03 Simulation Worlds
-- JVC-04 Civilization District
-- JVC-05 Governance District
-- JVC-06 Infrastructure District
-- JVC-07 Exploration District
-- JVC-08 Resilience District
-- JVC-09 Assets District
-- JVC-10 External Relations District
-- JVC-11 Living Systems District
-- JVC-12 World Network District
-- JVC-∞ Expansion Frontier
+The owner-approved canonical taxonomy (OD-031, 2026-12-04) is:
+- **12 principal districts:** JVC-01 Intelligence District, JVC-02 Creation District, JVC-03 Simulation Worlds, JVC-04 Civilization District, JVC-05 Governance District, JVC-06 Infrastructure District, JVC-07 Exploration District, JVC-08 Resilience District, JVC-09 Assets District, JVC-10 External Relations District, JVC-11 Living Systems District and JVC-12 World Network District.
+- **JVC-00 Central Citadel:** the Central Hub, outside the count of 12 principal districts; not a thirteenth principal district.
+- **JVC-∞ Expansion Frontier:** separate from the 12 principal districts.
 
 Approved spatial layers are Surface City, Subterranean Network, and Sky & Orbital Layer. Transit may be Physical, Neural, Knowledge, Trust or Mission-oriented. These labels are navigation/organization concepts and do not define separate security principals.
 

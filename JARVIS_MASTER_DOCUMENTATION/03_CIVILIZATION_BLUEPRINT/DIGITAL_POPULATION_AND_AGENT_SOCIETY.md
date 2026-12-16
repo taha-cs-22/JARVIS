@@ -1,6 +1,7 @@
 # Digital Population and Agent Society
 
-**Status:** APPROVED DESIGN. **Implementation authorization:** None.  
+**Status:** DESIGN CANDIDATE — no specific owner approval record is cited for this document. **Implementation authorization:** None.
+
 **Canonical role:** Spatial/social projection contract for registered identities and workforce activity.
 
 ## 1. Purpose and authority boundary
