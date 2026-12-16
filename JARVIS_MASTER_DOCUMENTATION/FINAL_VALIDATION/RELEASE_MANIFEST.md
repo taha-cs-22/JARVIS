@@ -2,8 +2,8 @@
 
 <badge>NOT FINAL / NOT RELEASED</badge>
 
-**Repository:** `taha-cs-22/JARVIS` (public; rename pending). **Base branch:** `main`. **Baseline candidate:** `5f3987c` on `docs/baseline-acceptance-2026-12-16`. **Identity branch:** `docs/public-identity-adr-0019`. PR #1 remains Draft, unmerged and untouched.  
-**Current inventory at this manifest update:** B1 has 441 tracked files. The documentation manifest and Git blob integrity manifest still describe the prior 442/441 checkpoint; they are regenerated in Phase 3.
+**Repository:** `taha-cs-22/JARVIS` (public; rename pending). **Base branch:** `main`. **Baseline candidate:** `5f3987c` on `docs/baseline-acceptance-2026-12-16`. **Identity branch:** `docs/public-identity-adr-0019`; current manifest commit `e347c88`. PR #1 remains Draft, unmerged and untouched.  
+**Current inventory at this manifest update:** 444 tracked files. `DOCUMENTATION_MANIFEST.json` records 444; `CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` contains 443 self-excluded entries generated from commit `4a8d8b7` / tree `c13837b`. B1 remains a 441-file candidate commit.
 
 **Product status:** Detailed design and OpenCode handoff baseline.  
 **Implementation authorization:** None.
