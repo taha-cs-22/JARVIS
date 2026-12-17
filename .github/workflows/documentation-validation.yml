@@ -28,4 +28,5 @@ jobs:
           "$RUNNER_TEMP/validator-venv/bin/python" -m pip install --no-cache-dir --disable-pip-version-check "jsonschema==4.25.1"
 
       - name: Validate documentation, manifests and targeted sensitive patterns
-        run: "$RUNNER_TEMP/validator-venv/bin/python" scripts/validate_documentation.py
+        run: |
+          "$RUNNER_TEMP/validator-venv/bin/python" scripts/validate_documentation.py
