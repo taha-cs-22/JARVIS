@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS",
   "branch": "remediation/pr2-review-2026-12-17",
-  "baseline_tree_sha": "535db08c6d33d204910369b7d7622292f22977fe",
-  "baseline_commit": "3ca44491e9e613813e13e59a15db6c3035d5adb6",
+  "baseline_tree_sha": "589f7ffec0bb4835fe2ce6e5cce8ae214708eb13",
+  "baseline_commit": "71e303f2c30bd22fd785360762a70b3eb1626c7d",
   "baseline_tracked_files": 446,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 and size from the local Git tree; not SHA-256 of raw bytes.",
@@ -60,8 +60,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_MASTER_HANDOFF.md",
-      "git_blob_sha": "fadedcbfb3ddcd9118e80b6815108698c8e10901",
-      "size_bytes": 22064
+      "git_blob_sha": "762250d9962e9e88e52aa1245d3ef903b09b4b45",
+      "size_bytes": 22106
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_READ_ORDER.md",
@@ -2095,8 +2095,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/DOCUMENTATION_MANIFEST.json",
-      "git_blob_sha": "3f2d6d150ac183d72f3f9d5ff2be09220d83b9e1",
-      "size_bytes": 47614
+      "git_blob_sha": "bab0686ad66bdcb152ecdaa2297df8f937a1c421",
+      "size_bytes": 48894
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/BASELINE_ACCEPTANCE_2026-12-16.md",
@@ -2120,8 +2120,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md",
-      "git_blob_sha": "f42be89d18d0944862fa0cacca86b45966ed9572",
-      "size_bytes": 18060
+      "git_blob_sha": "79998206a3ceebaf11209270758b038094bccf92",
+      "size_bytes": 18322
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/JSON_SCHEMA_VALIDATION_REPORT.md",
@@ -2145,8 +2145,8 @@
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/RELEASE_MANIFEST.md",
-      "git_blob_sha": "2af087d73b489d72fe8b8368bcff1b67742029f5",
-      "size_bytes": 37969
+      "git_blob_sha": "aa6792f4ad4f4cca28720eda6062b335d9ab5c30",
+      "size_bytes": 38196
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/FINAL_VALIDATION/VALIDATION_RUN_2026-12-03.md",
