@@ -265,7 +265,7 @@ The consolidated report `BATCH_COMPLETION_REPORTS/BATCH_90_BATCH01_08_SOURCE_REC
 - The 87 building entries are represented in 14 grouped blueprint files. The grouped documents do not consistently satisfy every mandatory per-building field; OD-014 remains open.
 - Requirement traceability remains design-level; component/test/evidence/human-acceptance links are incomplete.
 - Independent Draft 2020-12 meta-schema validation subsequently passed 47/47; positive/negative instance fixtures, cross-field/business-rule checks, compatibility/migration tests and API/event consumer compatibility remain pending.
-- Full-repository link/anchor, global ID, ownership, dependency-cycle and semantic contradiction scans remain pending.
+- At that 2026-12-04 checkpoint, full-repository link/anchor, global ID, ownership, dependency-cycle and semantic contradiction scans remained pending. Relative Markdown link/anchor and explicit internal path checks pass in the 2026-12-17 validation workflow; global ID, ownership, dependency-cycle and semantic contradiction checks remain open.
 - Licensed domain-reference records, held-out benchmark fixtures, target-hardware performance evidence, OD-014 and human release approval remain outstanding. OD-031 and OD-032 are CLOSED (2026-12-04 and 2026-12-05).
 - No implementation, host remediation, P3/Sandbox, provider adoption, purchase, deployment, or permission/policy change was performed or authorized.
 

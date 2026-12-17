@@ -73,7 +73,7 @@ Inventory evidence is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTO
 - [x] Registered Batch 01–06 source blocks have per-batch completion reports and archive/manifest verification.
 - [x] Ten Batch 07–08 Markdown source documents were manually content-reconciled; substantive content preserved with formatting/serialization differences only. Byte identity is not claimed.
 - [x] At this Batch 90 checkpoint OD-031/OD-032 were explicitly tracked owner decisions; both were subsequently CLOSED by owner approval (2026-12-04 and 2026-12-05). Existing IDs and taxonomy are preserved; no automatic renumbering or migration.
-- [ ] Full-repository Markdown link/path/anchor scan.
+- [x] Full-repository relative Markdown link/anchor and explicit internal path scan automated in the 2026-12-17 validation workflow (9 documented historical/excluded inline references excepted; external-link and semantic checks remain open).
 - [ ] Global stable-ID and requirement-to-acceptance traceability validation.
 - [ ] Dependency-cycle, duplicate-authority and semantic contradiction review.
 - [x] Independent JSON Schema Draft 2020-12 meta-schema validation: 47/47 passed.
@@ -88,7 +88,7 @@ Inventory evidence is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTO
 - [x] Batch 07–08: ten source Markdown documents manually compared in full; substantive content preserved, formatting/serialization differences only; byte identity not claimed.
 - [x] Archive identities, manifests, source crosswalks and per-batch completion reports are linked from the current branch.
 - [x] OD-031 and OD-032 are CLOSED by owner approval (2026-12-04 and 2026-12-05); existing IDs and taxonomy were preserved and no renumbering or migration occurred.
-- [ ] Complete full-repository links/anchors, requirement/ID/acceptance traceability, dependency-cycle and semantic contradiction checks.
+- [ ] Complete requirement/ID/acceptance traceability, dependency-cycle and semantic contradiction checks (relative Markdown links/anchors and explicit internal paths pass in the 2026-12-17 validation workflow).
 - [x] Independent JSON Schema Draft 2020-12 meta-schema validation: 47/47 passed.
 - [ ] Complete positive/negative instance and cross-field/business-rule tests, API/event consumer compatibility, benchmark/reference fixtures, license/consent review and final human release approval.
 
