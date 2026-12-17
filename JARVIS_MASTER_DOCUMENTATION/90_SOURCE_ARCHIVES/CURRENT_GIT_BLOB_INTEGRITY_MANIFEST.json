@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS",
   "branch": "remediation/pr2-review-2026-12-17",
-  "baseline_tree_sha": "31a1a20823b7005693c2520d634a49527e0953a9",
-  "baseline_commit": "3614e85545d7a7e06dc5842e23e005fed7512101",
+  "baseline_tree_sha": "535db08c6d33d204910369b7d7622292f22977fe",
+  "baseline_commit": "3ca44491e9e613813e13e59a15db6c3035d5adb6",
   "baseline_tracked_files": 446,
   "self_excluded_path": "JARVIS_MASTER_DOCUMENTATION/90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json",
   "hash_semantics": "Git blob object SHA-1 and size from the local Git tree; not SHA-256 of raw bytes.",
   "entries": [
     {
       "path": ".github/workflows/documentation-validation.yml",
-      "git_blob_sha": "60901f2356ed783ca662904a7d9a1d9d492428f4",
-      "size_bytes": 915
+      "git_blob_sha": "44b2fbf800b88565c149f7d9f7a05c60ffd91d2a",
+      "size_bytes": 927
     },
     {
       "path": "JARVIS_MASTER_DOCUMENTATION/00_START_HERE/AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md",
