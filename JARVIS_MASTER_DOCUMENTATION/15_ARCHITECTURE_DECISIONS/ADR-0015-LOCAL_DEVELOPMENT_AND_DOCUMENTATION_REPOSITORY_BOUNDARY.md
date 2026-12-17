@@ -7,7 +7,7 @@
 **Implementation authorization:** Historical. Documentation/repository governance only; source-code publishing, deployment and release automation remain unauthorized except for the documentation/schema/test CI foundation explicitly authorized by ADR-0019.  
 **Scope:** Historical separation of the local implementation workspace from the private documentation repository.
 
-> **Supersession note (2026-12-16):** ADR-0019 supersedes this ADR's private visibility, canonical hosted identity, documentation-only repository boundary, and blanket CI prohibition. Documentation and implementation now share the single public repository `taha-cs-22/JARVIS` (rename pending), subject to separate implementation authorization. The security exclusions, no-deployment/no-release-automation and no-host-change boundaries below remain in force. The original decision text is preserved unchanged as historical context; do not apply its “private repository” or “no CI/CD” statements to current work.
+> **Supersession note (2026-12-16):** ADR-0019 supersedes this ADR's private visibility, canonical hosted identity, documentation-only repository boundary, and blanket CI prohibition. Documentation and implementation now share the single public repository `taha-cs-22/JARVIS` (renamed from `taha-cs-22/JARVIS-Master-Blueprint`; rename complete), subject to separate implementation authorization. The security exclusions, no-deployment/no-release-automation and no-host-change boundaries below remain in force. The original decision text is preserved unchanged as historical context; do not apply its “private repository” or “no CI/CD” statements to current work.
 
 ## 1. Context
 

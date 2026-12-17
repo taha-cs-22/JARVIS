@@ -1,6 +1,6 @@
 # OpenCode Read Order
 
-> **Current-status pointer (2026-12-16):** Repository identity is public `taha-cs-22/JARVIS` (rename pending) under ADR-0019; ADR-0015 is superseded for visibility, hosted identity, repository structure and documentation/schema/test CI. Baseline candidate B1 is `5f3987c`; started work must still stop at the gates below and at the host-security/P3 gate. Dated sections are historical checkpoints.
+> **Current-status pointer (2026-12-17):** Repository identity is public `taha-cs-22/JARVIS` (renamed from `taha-cs-22/JARVIS-Master-Blueprint`; rename complete) under ADR-0019; ADR-0015 is superseded for visibility, hosted identity, repository structure and documentation/schema/test CI. Baseline candidate B1 is `5f3987c`; it is pushed as an ancestor of Draft PR #2 (`docs/public-identity-adr-0019`) and is not merged, not a release and not implementation authorization. Started work must still stop at the gates below and at the host-security/P3 gate. Dated sections are historical checkpoints.
 
 This is a mandatory reading sequence, not a suggestion to skim filenames. Read the full documents and follow their references. When a file is marked summary/index, follow its linked detailed specification.
 
@@ -66,14 +66,14 @@ Before further work, read:
 - `FINAL_VALIDATION/JSON_SCHEMA_VALIDATION_REPORT.md`
 - `FINAL_VALIDATION/CROSS_DOCUMENT_VALIDATION_CHECKLIST.md`
 
-Batch 01–08 source reconciliation is complete for the registered source set. The next work is independent final validation: full-repository links/anchors, global stable IDs and requirement-to-acceptance traceability, dependency cycles and semantic contradictions, positive/negative JSON Schema instance fixtures (independent Draft 2020-12 meta-schema validation already passes 47/47), API/event consumer compatibility and migration tests, specialist references/benchmarks, license/consent review, reproducible release snapshot and human approval. OD-031 and OD-032 are both CLOSED owner decisions. No implementation or host/P3/Sandbox authorization is implied.
+Batch 01–08 source reconciliation is complete for the registered source set. Full-repository Markdown link/anchor validation, JSON parsing and independent Draft 2020-12 meta-schema validation (47/47) pass and are automated in the 2026-12-17 documentation validation workflow. Independent final validation still requires global stable IDs and requirement-to-acceptance traceability, dependency cycles and semantic contradictions, positive/negative JSON Schema instance fixtures, API/event consumer compatibility and migration tests, specialist references/benchmarks, license/consent review, reproducible release snapshot and human approval. OD-031 and OD-032 are both CLOSED owner decisions. No implementation or host/P3/Sandbox authorization is implied.
 
 
 
 ## Finalization audit — 2026-12-04
 
 - Registered Batch 01–08 historical source reconciliation remains CLOSED: 2,407/2,407 distinct Batch 01–06 source blocks dispositioned; the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved (formatting/serialization differences only; byte identity is not claimed).
-- Current verified baseline (2026-12-05): branch `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree checkpoint: 442 tracked files, not truncated; integrity manifest has 441 entries because it excludes itself. The 2026-12-04 audit checkpoint was 430 tracked files / 429 integrity entries.
+- Historical verified baseline (2026-12-05): branch `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree checkpoint: 442 tracked files, not truncated; integrity manifest has 441 entries because it excludes itself. The 2026-12-04 audit checkpoint was 430 tracked files / 429 integrity entries. This 442/441 checkpoint was superseded by the Phase 2/3 manifests (444/443) and the 2026-12-17 remediation manifests (446/445).
 - Structural coverage reconfirmed: 27 capability dossiers; 87 canonical building registry entries across 14 grouped building-blueprint files; 47 JSON Schemas; six domain playbooks and six tool catalogs.
 - All 27 capability dossiers have an acceptance section and identify a mission/scope or equivalent capability contract. This is a structural dossier check, not implementation or test evidence.
 - Building decomposition is NOT closed: the 14 grouped files do not consistently provide every mandatory per-building field in the Building Blueprint and Lifecycle Standard (notably named accountable owner, service/interface bindings, data/permission classification, resource envelope, dependencies, lifecycle/health source and failure/recovery evidence). The 87 registry rows are not proof of complete operational blueprints.
@@ -153,7 +153,7 @@ Read `17_SCHEMAS_AND_CONTRACTS/SERVICE_CONTRACT_CONSUMER_TRACEABILITY_MATRIX.md`
 Read these before using any earlier checkpoint as current:
 
 - `00_START_HERE/AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md` — records the duplicate directory-prefix and conflicting gate-sequence conflicts, the interim authority rule, and the requirement not to renumber or bulk-move anything without a separate owner decision.
-- `15_ARCHITECTURE_DECISIONS/ADR-0019-UNIFIED_PUBLIC_REPOSITORY_AND_CONTINUOUS_FEATURE_BRANCH_DELIVERY.md` — single public repository `taha-cs-22/JARVIS` (rename pending), continuous feature-branch delivery, review/CI requirements and owner-only merge authority.
+- `15_ARCHITECTURE_DECISIONS/ADR-0019-UNIFIED_PUBLIC_REPOSITORY_AND_CONTINUOUS_FEATURE_BRANCH_DELIVERY.md` — single public repository `taha-cs-22/JARVIS` (renamed from `taha-cs-22/JARVIS-Master-Blueprint`; rename complete), continuous feature-branch delivery, review/CI requirements and owner-only merge authority.
 - `FINAL_VALIDATION/BASELINE_ACCEPTANCE_2026-12-16.md` — baseline candidate B1 (`5f3987c`), the Batch 67 exclusion rationale, evidence locations and explicit non-claims.
 
-Current non-claims: B1 is not a release, is not merged, is not pushed and is not implementation authorization. PR #1 remains untouched, Draft and unmerged. Gate 0 remains blocked, and WP-01 may not begin until Gate 0 passes, the baseline PR is reviewed and merged, and the owner explicitly authorizes implementation.
+Current non-claims: B1 is not a release, is not merged and is not implementation authorization. B1 is pushed as an ancestor of open Draft PR #2 (`docs/public-identity-adr-0019`, created at head `b1b1e43`), which is unmerged; the separate local `docs/baseline-acceptance-2026-12-16` branch itself has not been pushed as its own remote branch. PR #1 remains untouched, Draft and unmerged. Gate 0 remains blocked, and WP-01 may not begin until Gate 0 passes, the baseline PR is reviewed and merged, and the owner explicitly authorizes implementation.

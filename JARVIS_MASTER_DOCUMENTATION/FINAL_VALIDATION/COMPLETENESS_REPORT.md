@@ -1,7 +1,7 @@
 # Documentation Completeness Report
 
-**As of:** 2026-12-05  
-**Verified working-branch inventory:** 442 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged).  
+**As of:** 2026-12-05 (historical checkpoint; inventory clarifications added 2026-12-17)  
+**Historical verified working-branch inventory:** 442 tracked files on `docs/adr-expansion-2026-12-03` (recursive Git tree; PR #1 Draft, unmerged). Superseded by the Phase 2/3 `444/443` manifests and the 2026-12-17 remediation manifests (`446/445`).  
 **Status:** Broad design baseline with detailed subsystem coverage; final completeness is **not yet certified**.
 
 ## Structural coverage
@@ -23,10 +23,10 @@
 - Rendering, device/OS integration, installation/updates, scaling, resource/cost and deployment/recovery profiles.
 
 ## Verification basis and limitations
-- The validation run report records an earlier 373-file checkpoint. Counts in the historical sections below (including 427, 429, 430 and 438) are as-of-time checkpoints; the current verified working-branch inventory is 442 tracked files with 441 integrity entries (manifest self-excluded). The integrity manifest matches the HEAD 85da87c tree; the 21-file repair edits require separate regeneration.
+- The validation run report records an earlier 373-file checkpoint. Counts in the historical sections below (including 427, 429, 430, 438 and 442) are as-of-time checkpoints. The 442/441 checkpoint at PR #1 head `85da87c` was superseded by the Phase 2/3 444/443 manifests and the 2026-12-17 remediation 446/445 manifests; the current integrity manifest is refreshed for the remediated tree and records its own baseline.
 - All 47 schema files parse as JSON and declare Draft 2020-12; independent Draft 2020-12 meta-schema validation passed 47/47. Reference resolution, positive/negative instance fixtures, business-rule and compatibility tests remain open.
-- Seven key navigation documents passed local link checks; a full-repository scan remains open.
-- The current working-branch recursive Git tree and integrity manifest are tracked separately in the current branch inventory; repository naming and visibility reconciliation remain separate documentation work.
+- Seven key navigation documents passed local link checks at earlier checkpoints; full-repository relative Markdown link/anchor and explicit internal path checks are automated in the 2026-12-17 validation workflow.
+- The current working-branch recursive Git tree and integrity manifest are tracked separately in the current branch inventory. Repository identity and visibility are reconciled to public `taha-cs-22/JARVIS` under ADR-0019 (renamed from `taha-cs-22/JARVIS-Master-Blueprint`; rename complete).
 - Manifest directory counts are recomputed from direct parent paths in the same tree.
 - Structural presence does not prove semantic completeness.
 - Registered Batch 01–08 source reconciliation is complete: Batch 01–06 source blocks have explicit dispositions, and the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved; formatting/serialization differences only. Byte identity is not claimed. OD-031 and OD-032 are CLOSED by owner approval; Batch 02 is 592/592 resolved.
@@ -63,7 +63,7 @@ The registered Batch 01–08 historical source set now has documented source-to-
 ## Historical Batch 90 source-accounting status
 
 - Working branch at that 2026-12-03 reconciliation checkpoint: `docs/adr-expansion-2026-12-03`.
-- Tracked inventory at that historical checkpoint: 427 files; the Git blob integrity manifest excludes itself and is refreshed against the recursive tree. The current verified working-branch inventory is 442 tracked files with 441 integrity entries, as also recorded in the latest section below.
+- Tracked inventory at that historical checkpoint: 427 files; the Git blob integrity manifest excludes itself. Later inventories superseded this historical checkpoint: 442/441 at PR #1 head, Phase 2/3 444/443, and the 2026-12-17 remediation 446/445 manifests.
 - Batch 01: 598/598 source blocks; Batch 02: 592/592; Batch 03: 311/311 (298 new voice/experience specifications plus 13 blocks in the distinct updated Documentation Index version); Batch 04: 405/405; Batch 05: 281/281; Batch 06: 220/220.
 - Total Batch 01–06: **2,407/2,407 distinct source blocks accounted for**, matching the source inventory baseline.
 - Batch 07–08: ten source Markdown documents manually compared in full; substantive content preserved, with formatting/serialization differences only. Byte identity is not claimed.
@@ -80,7 +80,7 @@ The Batch 03 cumulative archive contains a separate 13-block Documentation Index
 ## Finalization audit — 2026-12-04 (historical checkpoint)
 
 - Registered Batch 01–08 historical source reconciliation remains CLOSED: 2,407/2,407 distinct Batch 01–06 source blocks dispositioned; the ten Batch 07–08 Markdown source documents were manually compared in full with substantive content preserved (formatting/serialization differences only; byte identity is not claimed).
-- Working branch at this 2026-12-04 historical checkpoint: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree at this checkpoint: 429 tracked blobs, not truncated; the integrity manifest had 428 entries because it excludes itself. The current inventory is 442 tracked files / 441 integrity entries.
+- Working branch at this 2026-12-04 historical checkpoint: `docs/adr-expansion-2026-12-03`; PR #1 remains Draft, open and unmerged. Recursive Git tree at this checkpoint: 429 tracked blobs, not truncated; the integrity manifest had 428 entries because it excludes itself. Later inventories superseded this checkpoint: 442/441 (historical PR #1 head), 444/443 (Phase 2/3), and 446/445 (2026-12-17 remediation manifests).
 - Structural coverage reconfirmed: 27 capability dossiers; 87 canonical building registry entries across 14 grouped building-blueprint files; 47 JSON Schemas; six domain playbooks and six tool catalogs.
 - All 27 capability dossiers have an acceptance section and identify a mission/scope or equivalent capability contract. This is a structural dossier check, not implementation or test evidence.
 - Building decomposition is NOT closed: the 14 grouped files do not consistently provide every mandatory per-building field in the Building Blueprint and Lifecycle Standard (notably named accountable owner, service/interface bindings, data/permission classification, resource envelope, dependencies, lifecycle/health source and failure/recovery evidence). The 87 registry rows are not proof of complete operational blueprints.
@@ -94,7 +94,7 @@ The Batch 03 cumulative archive contains a separate 13-block Documentation Index
 
 ## Historical post-audit inventory refresh — 2026-12-04
 
-At this historical 2026-12-04 checkpoint, the addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the working-branch inventory from the preceding 429-file audit checkpoint to **430 tracked files**. The Documentation Manifest recorded 430 at that checkpoint; the Git blob integrity manifest contained 429 entries because it self-excludes. The recursive tree was not truncated, and the post-refresh integrity comparison reported zero missing, zero mismatched and zero unlisted files. PR #1 remains Draft and unmerged. This inventory refresh did not close OD-014 or the remaining independent release gates; OD-032 was subsequently CLOSED by owner approval on 2026-12-05, after OD-031 was closed on 2026-12-04. The current inventory is 442 tracked files / 441 integrity entries.
+At this historical 2026-12-04 checkpoint, the addition of `FINAL_VALIDATION/BUILDING_DECOMPOSITION_AUDIT.md` increased the working-branch inventory from the preceding 429-file audit checkpoint to **430 tracked files**. The Documentation Manifest recorded 430 at that checkpoint; the Git blob integrity manifest contained 429 entries because it self-excludes. The recursive tree was not truncated, and the post-refresh integrity comparison reported zero missing, zero mismatched and zero unlisted files. PR #1 remains Draft and unmerged. This inventory refresh did not close OD-014 or the remaining independent release gates; OD-032 was subsequently CLOSED by owner approval on 2026-12-05, after OD-031 was closed on 2026-12-04. Later inventories superseded this 430-file checkpoint: 442/441 (historical PR #1 head), 444/443 (Phase 2/3), and 446/445 (2026-12-17 remediation manifests).
 
 
 ## Latest building decomposition and owner-decision checkpoint — 2026-12-04
@@ -102,7 +102,7 @@ At this historical 2026-12-04 checkpoint, the addition of `FINAL_VALIDATION/BUIL
 - The normalized decomposition register contains 87/87 canonical records matched to 87/87 source building sections, with zero missing sections or catalog/name mismatches.
 - This closes record coverage only. Owner roles, concrete service IDs/bindings, workforce, field-level data classification, resource envelopes, typed dependencies, health sources, full failure/recovery mappings and exact test/evidence references remain unresolved. All unverified bindings are `CONCEPTUAL_ONLY`; OD-014 remains OPEN.
 - OD-031 and OD-032 are CLOSED by owner approval. OD-032 preserves immutable district-scoped canonical IDs, separate spatial paths and verified-alias-only semantics. No migration occurred.
-- Working branch inventory is 442 tracked blobs, with 441 integrity entries excluding the integrity manifest. Latest tree is not truncated; exact comparison of all non-self blobs reports zero missing, mismatched or extra entries (see current integrity manifest).
+- Historical working-branch inventory recorded for PR #1 head `85da87c`: 442 tracked blobs, with 441 integrity entries excluding the integrity manifest; the comparison reported zero missing, mismatched or extra entries at that checkpoint. Superseded by Phase 2/3 (`444/443`) and the 2026-12-17 remediation manifests (`446/445`).
 - PR #1 remains Draft, open and unmerged. Release remains NOT FINAL / NOT RELEASED.
 
 

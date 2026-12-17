@@ -4,7 +4,9 @@
 **Date:** 2026-12-16  
 **Decision owner:** Repository owner (directive of 2026-12-16)  
 **Status:** Owner decisions D1 and D2 recorded. B1 is a documentation baseline candidate, not a release and not implementation authorization.  
-**Related:** PR #1, repair commit `cfb566d`, exclusion commit `5f3987c`.
+**Related:** PR #1, PR #2, repair commit `cfb566d`, exclusion commit `5f3987c`.
+
+**2026-12-17 remediation note:** Current-state statements below were updated for repository rename completion, Draft PR #2 delivery, the 446/445 remediated inventory and the added documentation validation workflow. Original dated decisions D1/D2 and historical count tables are preserved.
 
 ## 1. Verified inputs
 
@@ -66,15 +68,15 @@ The PR head and repair head differ by the net effect of the 21-file repair commi
 | Tracked files | 442 | 442 | 441 |
 | Integrity entries after regeneration | 441 | 441 | 440 |
 
-The B1 tree does not itself include the Phase 2 governance documents (ADR-0019, the authority-tree reconciliation, or this record's repository copy). Phase 2 added them and Phase 3 regenerated the manifests: the current Phase 2/3 branch has 444 tracked files, the documentation manifest records 444, and the integrity manifest contains 443 self-excluded entries. The exact integrity baseline commit and tree are recorded in the integrity manifest itself.
+The B1 tree does not itself include the Phase 2 governance documents (ADR-0019, the authority-tree reconciliation, or this record's repository copy). Phase 2 added them and Phase 3 regenerated the manifests for a 444-file tree (444/443). The 2026-12-17 remediation added `.github/workflows/documentation-validation.yml` and `scripts/validate_documentation.py` and regenerated the manifests for the 446-file tree: the documentation manifest records 446 and the integrity manifest contains 445 self-excluded entries. The exact integrity baseline commit and tree are recorded in the integrity manifest itself.
 
 ## 5. Residual risks and open items
 
-1. **Resolved in Phase 3:** `DOCUMENTATION_MANIFEST.json` and `CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` now describe the 444-file Phase 2/3 tree (`444/443`); the integrity manifest records its own baseline commit and tree. B1's own `441/440` counts remain historical for the candidate commit. This does not make the baseline releasable.
+1. **Resolved in Phase 3, refreshed in the 2026-12-17 remediation:** `DOCUMENTATION_MANIFEST.json` and `CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` now describe the 446-file remediated tree (`446/445`); the Phase 2/3 `444/443` tree and B1's own `441/440` counts remain historical checkpoints. The integrity manifest records its own baseline commit and tree. This does not make the baseline releasable.
 2. Batch 67's historical report is absent from B1. This is intentional; it remains in Git history and in the external evidence pack.
-3. PR #1 remains untouched and is not part of B1. A new Draft PR is required after Phase 5.
-4. No CI, full-history secret scan, host/P3 clearance, backup/restore drill, or license decision exists. Gate 0 remains blocked.
-5. The repository has not yet been renamed. Current-status documents use `taha-cs-22/JARVIS`; historical text and the preserved ADR-0015 decision body retain `JARVIS-Master-Blueprint` pending the rename.
+3. PR #1 remains untouched and is not part of B1. The replacement Draft PR is PR #2 (`docs/public-identity-adr-0019`), open and unmerged, carrying B1 in its pushed ancestry.
+4. A least-privilege documentation validation workflow is added on 2026-12-17 (hosted run evidence is recorded in the external remediation pack). Branch protection/required-check enforcement, full-history secret scan, host/P3 clearance, backup/restore drill, disk/resource headroom, isolated dependency/project baseline, license decision and owner sign-off remain open. Gate 0 remains blocked.
+5. The repository has been renamed to `taha-cs-22/JARVIS` (rename complete). Current-status documents use `taha-cs-22/JARVIS`; historical text and the preserved ADR-0015 decision body retain `JARVIS-Master-Blueprint` as provenance ("renamed from").
 
 ## 6. Sign-off
 

@@ -1,4 +1,11 @@
-> **Current-status pointer (2026-12-16):** Entries dated on or before 2026-12-05 are historical checkpoints. The repository is now intentionally public as `taha-cs-22/JARVIS` (rename pending) under ADR-0019; ADR-0015 is superseded for visibility, hosted identity, repository structure and documentation/schema/test CI. Baseline candidate B1 is `5f3987c`. OD-031 was CLOSED on 2026-12-04 and OD-032 on 2026-12-05; Batch 02 is 592/592 resolved.
+> **Current-status pointer (2026-12-17):** Entries dated on or before 2026-12-05 are historical checkpoints. The repository is now intentionally public as `taha-cs-22/JARVIS` (renamed from `taha-cs-22/JARVIS-Master-Blueprint`; rename complete) under ADR-0019; ADR-0015 is superseded for visibility, hosted identity, repository structure and documentation/schema/test CI. Baseline candidate B1 is `5f3987c`, pushed as an ancestor of Draft PR #2 (`docs/public-identity-adr-0019`) and not merged; PR #1 remains untouched, Draft and unmerged. OD-031 was CLOSED on 2026-12-04 and OD-032 on 2026-12-05; Batch 02 is 592/592 resolved.
+
+## 2026-12-17 — Pre-merge remediation and documentation validation
+- Corrected current-state repository identity (rename complete to `taha-cs-22/JARVIS`), inventory counts (446 tracked files / 445 self-excluded integrity entries after adding the workflow and validation script), B1/PR #2 delivery status and passed-vs-open validation statements.
+- Preserved historical 442/441, 444/443 and 441-file checkpoints as dated historical records; added provenance notes rather than rewriting historical reports.
+- Added least-privilege `.github/workflows/documentation-validation.yml` and `scripts/validate_documentation.py` covering JSON parsing, Draft 2020-12 schema meta-validation, manifest and integrity verification, Markdown link/anchor and internal path checks, conflict-marker checks and a safe targeted credential-pattern scan (not full-history secret clearance).
+- Regenerated `DOCUMENTATION_MANIFEST.json` and `90_SOURCE_ARCHIVES/CURRENT_GIT_BLOB_INTEGRITY_MANIFEST.json` for the remediated 446-file tree.
+- Documentation/configuration only: no merge, push to `main`, force-push, history rewrite, branch deletion, permission/protection change, secrets change, license selection, WP-01 or product implementation. Gate 0 remains blocked; branch protection/required checks, full-history secret clearance, host/P3 clearance, backup/restore drill, isolated dependency/project baseline, license decision and owner approval remain open.
 
 ## 2026-12-16 — Public identity, ADR-0019 and baseline candidate B1
 - Added `15_ARCHITECTURE_DECISIONS/ADR-0019-UNIFIED_PUBLIC_REPOSITORY_AND_CONTINUOUS_FEATURE_BRANCH_DELIVERY.md`. It establishes the single public repository identity `taha-cs-22/JARVIS` by rename, continuous feature-branch delivery, review/CI requirements and owner-only merge authority.
@@ -6,7 +13,7 @@
 - Added `00_START_HERE/AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md` recording the duplicate numeric prefixes and the four conflicting gate sequences, with no renumbering or bulk move authorized.
 - Added `FINAL_VALIDATION/BASELINE_ACCEPTANCE_2026-12-16.md` accepting `5f3987c` as baseline candidate B1, a forward-commit exclusion of the Batch 67 PR variant from `cfb566d`.
 - Updated root README, Start Here README, Master Status, OpenCode Master Handoff, OpenCode Read Order, Documentation Index, Release Manifest and the 2026-12-03 validation run with dated current-status pointers.
-- Documentation-only: no implementation, deployment, provider, purchase, host or permission change. PR #1 remains untouched, Draft and unmerged; B1 is not pushed, not merged and not a release; Gate 0 remains blocked.
+- Documentation-only: no implementation, deployment, provider, purchase, host or permission change. PR #1 remains untouched, Draft and unmerged. As of 2026-12-16, B1 was not yet pushed; it was subsequently pushed as an ancestor of Draft PR #2 on 2026-12-17. B1 remains not merged and not a release; Gate 0 remains blocked.
 
 ## 2026-12-16 — Phase 3 manifest regeneration
 - Updated `DOCUMENTATION_MANIFEST.json` to public `taha-cs-22/JARVIS`, branch `docs/public-identity-adr-0019`, 444 tracked files, recomputed direct directory counts, 19 ADRs, and current manifest-consistency statements.

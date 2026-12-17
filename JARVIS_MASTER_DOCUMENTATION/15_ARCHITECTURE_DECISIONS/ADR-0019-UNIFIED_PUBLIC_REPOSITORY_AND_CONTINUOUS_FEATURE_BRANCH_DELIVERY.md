@@ -6,6 +6,8 @@
 **Implementation authorization:** Repository governance and documentation delivery only. This ADR does not authorize WP-01 code, runtime changes, deployment, external services, spending, host changes or permission changes.  
 **Scope:** One public JARVIS repository, its canonical identity, continuous feature-branch delivery, review and CI requirements, merge authority, and the relationship to PR #1.
 
+> **Delivery implementation note (2026-12-17):** The replacement Draft PR is PR #2 (`docs/public-identity-adr-0019`), whose pushed ancestry includes B1 `5f3987c`; the separate local `docs/baseline-acceptance-2026-12-16` branch was not pushed as its own remote branch. This note records implementation of the existing decision; the original decision text and status are unchanged.
+
 ## 1. Context
 
 JARVIS documentation has been hosted in the existing repository `taha-cs-22/JARVIS-Master-Blueprint`. The owner has decided that the repository is intentionally public and that the canonical repository identity shall be `taha-cs-22/JARVIS`. The rename is a repository rename, not a new repository. A second repository, a `JARVIS-Core` repository, or a documentation/implementation split is not authorized by this decision.
@@ -85,7 +87,7 @@ The original ADR-0015 text is preserved unchanged below its dated supersession n
 
 1. Baseline candidate B1 is commit `5f3987cbb657c33cd004efd211af1e0649f57582` on `docs/baseline-acceptance-2026-12-16`, based on repair commit `cfb566d` with the Batch 67 PR variant excluded by forward commit.
 2. B1 is a documentation baseline candidate, not a release and not implementation authorization.
-3. A new Draft PR from the repaired baseline branch to `main` supersedes PR #1 for review purposes. PR #1 remains untouched until the replacement is accepted; it is not merged.
+3. A replacement Draft PR from the repaired baseline branch to `main` supersedes PR #1 for review purposes; this was implemented as Draft PR #2 on branch `docs/public-identity-adr-0019`, whose pushed ancestry includes B1. PR #1 remains untouched until the replacement is accepted; it is not merged.
 4. Any merge of the baseline PR requires explicit owner approval after required checks pass.
 5. Closing PR #1 as superseded requires separate owner approval.
 

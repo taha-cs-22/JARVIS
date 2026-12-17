@@ -2,7 +2,7 @@
 
 Public cumulative design and OpenCode handoff repository for JARVIS: a local-first, voice-first personal desktop intelligent operations platform.
 
-Canonical repository identity: `taha-cs-22/JARVIS` (rename of the existing repository; no second repository). Public visibility is intentional and governed by [ADR-0019](JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0019-UNIFIED_PUBLIC_REPOSITORY_AND_CONTINUOUS_FEATURE_BRANCH_DELIVERY.md).
+Canonical repository identity: `taha-cs-22/JARVIS` (public; renamed from the existing `taha-cs-22/JARVIS-Master-Blueprint` repository; rename complete; no second repository). Public visibility is intentional and governed by [ADR-0019](JARVIS_MASTER_DOCUMENTATION/15_ARCHITECTURE_DECISIONS/ADR-0019-UNIFIED_PUBLIC_REPOSITORY_AND_CONTINUOUS_FEATURE_BRANCH_DELIVERY.md).
 
 ## Start here — mandatory for OpenCode
 1. [OpenCode Master Handoff](JARVIS_MASTER_DOCUMENTATION/00_START_HERE/OPENCODE_MASTER_HANDOFF.md)

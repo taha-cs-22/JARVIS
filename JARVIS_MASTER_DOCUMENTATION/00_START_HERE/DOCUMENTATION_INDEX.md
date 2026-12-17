@@ -1,6 +1,6 @@
 # Documentation Index
 
-> **Current-status pointer (2026-12-16):** Canonical repository identity is public `taha-cs-22/JARVIS` (rename pending), governed by ADR-0019. ADR-0015 is superseded for visibility, hosted identity, repository structure and documentation/schema/test CI. Baseline candidate B1 is `5f3987c` on `docs/baseline-acceptance-2026-12-16`; see `FINAL_VALIDATION/BASELINE_ACCEPTANCE_2026-12-16.md` and `00_START_HERE/AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md`. This pointer does not authorize implementation.
+> **Current-status pointer (2026-12-17):** Canonical repository identity is public `taha-cs-22/JARVIS` (renamed from `taha-cs-22/JARVIS-Master-Blueprint`; rename complete; no second repository), governed by ADR-0019. ADR-0015 is superseded for visibility, hosted identity, repository structure and documentation/schema/test CI. Baseline candidate B1 is `5f3987c`; it is pushed as an ancestor of open Draft PR #2 (`docs/public-identity-adr-0019`) and is not merged, not a release and not implementation authorization. PR #1 remains untouched, Draft and unmerged. See `FINAL_VALIDATION/BASELINE_ACCEPTANCE_2026-12-16.md` and `00_START_HERE/AUTHORITY_TREE_AND_SEQUENCE_RECONCILIATION.md`. This pointer does not authorize implementation.
 
 | Domain | Directory | Focus |
 |---|---|---|

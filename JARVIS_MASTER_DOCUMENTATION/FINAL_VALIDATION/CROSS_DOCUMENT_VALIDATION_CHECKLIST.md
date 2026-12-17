@@ -1,6 +1,6 @@
 # Cross-Document Validation Checklist
 
-**Status:** Required final validation procedure; not yet fully executed.
+**Status:** Required final validation procedure; not yet fully executed. Relative Markdown link/anchor, manifest and integrity automation was added on 2026-12-17; semantic, instance-fixture, compatibility and human release checks remain open.
 
 ## Identity and naming
 - [ ] Unique capability IDs and canonical names.
@@ -99,7 +99,7 @@ Inventory evidence is recorded in `90_SOURCE_ARCHIVES/BATCH_01_06_SOURCE_INVENTO
 ## Finalization audit addendum — 2026-12-04 (historical checkpoint)
 
 ### Verified on the working branch at this checkpoint
-- Recursive Git tree at this 2026-12-04 checkpoint: 429 tracked blobs; not truncated. The current inventory is 442 tracked files / 441 integrity entries.
+- Recursive Git tree at this 2026-12-04 checkpoint: 429 tracked blobs; not truncated. Later inventories superseded this checkpoint: 442/441 (historical PR #1 head), 444/443 (Phase 2/3), and 446/445 (2026-12-17 remediation manifests).
 - Structural counts: 27 capability dossiers, 87 building registry entries, 14 grouped building-blueprint files, 47 JSON Schemas, six domain playbooks and six tool catalogs.
 - All 27 capability dossiers were inspected at heading/structure level; each contains a dedicated Acceptance section. This does not establish implementation or test completion.
 - All 14 grouped building-blueprint files were inspected. Coverage is uneven: several districts provide per-building purpose/controls/acceptance prose, while a number of entries omit mandatory standard fields such as accountable owner, explicit facilities/interfaces, data classes/permissions, resource envelope, dependencies, lifecycle/health source and failure/recovery behavior. OD-014 remains OPEN.
@@ -169,7 +169,7 @@ These checked items represent document coverage only. OD-014 remains OPEN; no im
 - [x] All 47 JSON Schemas individually re-fetched and parsed; 47/47 declare Draft 2020-12; no `$ref` keywords found in the set.
 - [x] Independent Draft 2020-12 meta-schema validation passed 47/47 (verified during the baseline audit).
 - [x] Ten core City/decomposition/navigation documents checked for relative Markdown link targets: 7 relative links checked, zero broken targets.
-- [ ] Full-repository Markdown link/path/anchor scan remains open.
+- [x] Full-repository relative Markdown link/anchor and explicit internal path scan added in the 2026-12-17 validation workflow (9 documented historical/excluded inline references excepted); external-link checking and semantic ID/relationship validation remain open.
 - [ ] Positive/negative instance fixtures, cross-field/business-rule checks, compatibility/migration tests and runtime enforcement remain open.
 
 
@@ -211,3 +211,10 @@ The new matrix is design-level only; no implementation or test pass is claimed.
 - [ ] Execute consumer contract, compatibility, migration and rollback tests.
 
 OD-017 remains OPEN; this matrix is logical design traceability only.
+
+
+## 2026-12-17 validation automation update
+
+- [x] Full-repository JSON parse, Draft 2020-12 schema meta-validation (47/47), documentation manifest counts/direct-directory counts, Git blob integrity manifest, relative Markdown links/anchors, explicit internal path references, conflict-marker scan and safe targeted sensitive-pattern scan are implemented in `scripts/validate_documentation.py` and the least-privilege workflow `.github/workflows/documentation-validation.yml`.
+- [x] Local validation evidence and hosted run evidence are collected in the external 2026-12-17 remediation evidence pack.
+- [ ] Full-history secret clearance, positive/negative JSON Schema instance fixtures, cross-field/business-rule checks, API/event compatibility, global ID/ownership/dependency-cycle/contradiction validation, reproducible release snapshot and human owner release approval remain open.
