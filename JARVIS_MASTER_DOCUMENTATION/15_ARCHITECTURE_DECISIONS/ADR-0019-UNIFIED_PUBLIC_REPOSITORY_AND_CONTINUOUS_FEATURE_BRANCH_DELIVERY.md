@@ -6,7 +6,7 @@
 **Implementation authorization:** Repository governance and documentation delivery only. This ADR does not authorize WP-01 code, runtime changes, deployment, external services, spending, host changes or permission changes.  
 **Scope:** One public JARVIS repository, its canonical identity, continuous feature-branch delivery, review and CI requirements, merge authority, and the relationship to PR #1.
 
-> **Delivery implementation note (2026-12-17):** The replacement Draft PR is PR #2 (`docs/public-identity-adr-0019`), whose pushed ancestry includes B1 `5f3987c`; the separate local `docs/baseline-acceptance-2026-12-16` branch was not pushed as its own remote branch. This note records implementation of the existing decision; the original decision text and status are unchanged.
+> **Delivery implementation note (2026-12-17):** The replacement Draft PR is PR #2 (`docs/public-identity-adr-0019`), whose pushed ancestry includes B1 `5f3987c`; the separate local `docs/baseline-acceptance-2026-12-16` branch was not pushed as its own remote branch. This note and the §5 item 3 implementation annotation record implementation of the existing decision; the original decision rationale and status are unchanged.
 
 ## 1. Context
 
