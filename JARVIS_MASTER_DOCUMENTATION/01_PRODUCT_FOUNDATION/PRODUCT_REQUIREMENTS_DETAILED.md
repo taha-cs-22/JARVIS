@@ -6,23 +6,23 @@
 Shall = mandatory; Should = strong recommendation; May = optional; Must not = prohibited; Approved = explicitly accepted; Baseline = necessary elaboration; Benchmark Required = empirical comparison; Open = unresolved.
 
 ## PRD-01 Assistant identity and conversation
-One primary JARVIS identity and consistent default personality/voice. Future personas cannot split identity, memory authority, permissions, or governance. Preserve scoped context, references, corrections, active workspace, and unresolved intent. Distinguish ask, research, analyze, propose, prepare, execute, inspect, cancel. Clarify material ambiguity before consequential action.
+One primary JARVIS identity and consistent default personality/voice. Future personas cannot split identity, memory authority, permissions, or governance. Preserve scoped context, references, corrections, active workspace, and unresolved intent. Distinguish ask, research, analyze, propose, prepare, execute, inspect, cancel. Understand user intent, references, corrections and follow-up requests; support natural interruption and turn-taking. Distinguish information requests, proposals, preparation, execution and approval. Clarify material ambiguity before consequential action and do not present uncertain interpretation as fact.
 
 ## PRD-02 Egyptian Arabic voice
-Egyptian Arabic is first-class with natural English technical terms and code-switching. Support local wake, capture, VAD, STT, dialogue/context, TTS, barge-in, microphone/device state, online/offline capability awareness, and quality/latency measurement. Providers remain unselected until benchmarked on representative dialect data and target hardware.
+Egyptian Arabic is first-class with natural English technical terms and code-switching. Support local wake, audio capture, voice activity detection, STT, dialogue/context processing, TTS, barge-in, microphone and audio-device state, online/offline capability awareness, and measured voice quality and latency. Providers remain unselected until benchmarked on representative dialect data and target hardware.
 
 ## PRD-03 Energy Core
 Locked modes: Immersive (large central purple holographic Core), Compact (small floating circular Core), Hidden (no visible UI while enabled/authorized background runtime and local wake continue). Core communicates state; it is not the detailed project-management surface.
 
 ## PRD-04 Desktop operations environment
-Distinct Assistant, Civilization, Projects, Dashboards, and System/Governance workspaces. Preserve context, deep-link authorized entities, provide contextual dashboards, separate UI/runtime lifecycles, and expose health/audit/approvals/settings appropriately. Conversation is not transcript-first chat or a persistent dashboard wall.
+Distinct Assistant, Civilization, Projects, Dashboards, and System/Governance workspaces. Preserve context between workspaces, open entities directly, provide contextual dashboards, separate UI process from background runtime, and expose system health, audit, approvals and settings through appropriate operations surfaces. Conversation is not a conventional transcript-first chat or a persistent dashboard wall.
 
 ## PRD-05 Virtual civilization
-Infinite extensibility; hybrid radial/organic/independent-zone planning; 12 principal districts plus Expansion Frontier; Surface/Subterranean/Sky-Orbital layers; multi-scale district/neighborhood/building/floor/facility/operational/system/data views; command, history, economy, construction, exploration, transit, events, world networks; persistent logical state; governed expansion; resource-aware rendering.
+Infinite extensibility; hybrid radial/organic/independent-zone planning; 12 principal districts plus Expansion Frontier; Surface/Subterranean/Sky-Orbital layers; multi-scale district/neighborhood/building/floor/facility/operational/system/data views; command, history, economy, construction, exploration, transit, events, world networks; persistent logical state across user absence; governed construction and expansion lifecycle; resource-aware rendering.
 Districts: JVC-00 Central Citadel; JVC-01 Intelligence; JVC-02 Creation; JVC-03 Simulation Worlds; JVC-04 Civilization; JVC-05 Governance; JVC-06 Infrastructure; JVC-07 Exploration; JVC-08 Resilience; JVC-09 Assets; JVC-10 External Relations; JVC-11 Living Systems; JVC-12 World Network; JVC-∞ Expansion Frontier.
 
 ## PRD-06 Universal visual presentation
-Resolve requested mission/project/building/agent/report/workflow/system from explicit ID/context; clarify materially ambiguous targets; compose suitable views; preserve entity/source identity; show freshness/unavailable states; support multi-view and deep links.
+Resolve requested mission/project/building/agent/report/workflow/system from explicit ID/context; clarify materially ambiguous targets; compose suitable views; preserve entity/source identity; show freshness/unavailable states; support multiple related views side by side and deep links to the underlying entity.
 
 ## PRD-07 Projects and workspaces
 Manage project identity, goals, scope, artifacts, milestones, missions, decisions, risks, delivery. Use authoritative project/mission data, not conflicting duplicate task states.
@@ -43,7 +43,7 @@ Working, episodic, semantic, procedural, project, and civilization history are d
 Observe only permitted signals; discover gaps; challenge assumptions; simulate alternatives; propose evidence-backed improvements. Execute only after explicit approval; evaluate outcomes without self-changing authority.
 
 ## PRD-13 Governance and user control
-Identity, authentication, authorization, policy, approval, isolation, audit, privacy, emergency stop. Approval is scoped and revalidated after material changes.
+Identity, authentication, authorization, policy evaluation, approval, isolation, audit, privacy and an emergency-stop capability. Approval is scoped and revalidated after material changes.
 
 ## PRD-14 Local-first hybrid infrastructure
 Prioritize local execution; online providers only when configured/permitted; graceful network degradation.
@@ -52,7 +52,7 @@ Prioritize local execution; online providers only when configured/permitted; gra
 Measure/budget CPU, RAM, storage, network, model/API cost, agent time, rendering. Core runtime/safety/authorized operations outrank visuals/background discovery.
 
 ## PRD-16 Resilience and recovery
-Checkpoints, bounded retries, idempotency, cancellation, recovery, auditable transitions; verify restored state before healthy.
+Appropriate checkpoints, safe bounded retries, idempotency, cancellation, recovery and auditable state transitions; verify restored state before reporting healthy.
 
 ## PRD-17 External worlds and integrations
 Controlled gateways with explicit identity, scopes, credentials, policy, quotas, monitoring, disconnect/revocation.
@@ -61,7 +61,7 @@ Controlled gateways with explicit identity, scopes, credentials, policy, quotas,
 18 Personal Data Sovereignty; 19 Evidence & Truth Provenance; 20 Temporal Intelligence; 21 Reality Versioning & Branch Management; 22 Systemic Risk & Cascade Analysis; 23 Personal Growth & Mastery; 24 Universal Context Continuity; 25 Capability Lifecycle & Compatibility; 26 Universal Accessibility; 27 JARVIS Meta-Architecture. Each has a dedicated specification, owner, interfaces, constraints, and acceptance requirements in the relevant domain folders.
 
 ## Cross-cutting constraints
-No self-authorization; no memory-as-authority; no visual state as execution authority; no unbounded agents/background work; no hidden data transfer; no false progress/completion; no forced microservices; no destructive repository cleanup without evidence, backup, and approval.
+No self-authorization; no memory-as-authority; no visual state as execution authority; no unbounded agents/background work; no hidden data transfer; no false progress/completion; no dependency on a high-end GPU for essential assistant capabilities; no forced microservices architecture at the outset; no destructive repository cleanup without evidence, backup and approval.
 
 ## Release acceptance
-Every included capability requires user-visible behavior, correctness/data integrity, permission enforcement, failure behavior, resource behavior, observability/audit, documentation, and reproducible acceptance evidence. Planned features must be labeled planned.
+Deliver incrementally: establish a coherent, correct, secure and useful operational core before the full 3D Civilization; City development must not delay runtime correctness, security or core usefulness. Every included capability requires explicit acceptance criteria and evidence covering user-visible behavior, correctness/data integrity, permission enforcement, failure behavior, resource behavior, observability/audit, documentation and supportability. Planned features must be labeled planned, never implied to exist.

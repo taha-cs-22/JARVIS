@@ -29,3 +29,8 @@ Trust paths show principal → device → capability → resource boundary and r
 
 ## 8. Acceptance
 Routes preserve access control; navigation is reversible; cross-layer relationships are explained; no invented travel metrics; keyboard/voice/non-spatial wayfinding supported; no navigation command starts execution.
+
+
+## Normative transit/network system contract
+
+The detailed contract in TRANSIT_AND_NETWORK_SYSTEMS.md is normative for the five semantic route classes and World Gate boundaries. This experience document governs user-facing wayfinding and navigation. It does not define or implement the underlying transport, identity, policy, mission or knowledge services. Physical, Neural, Knowledge, Trust and Mission routes remain semantically distinct; navigation never starts execution or grants access.

@@ -4,7 +4,7 @@
 
 This directory is the canonical spatial taxonomy. District IDs are stable. Neighborhoods are functional groupings; a neighborhood is not a permission boundary. A building or facility may be added only with an owner, purpose, capabilities, contracts, data classes, resource profile, lifecycle, and acceptance criteria.
 
-## JVC-00 — Central Citadel
+## JVC-00 — Central Citadel (Central Hub; outside the 12 principal districts)
 Mission: assistant identity, executive command, strategy, memory access, council review, innovation, continuity.
 - JVC-00-N-CORE — Core Quarter
 - JVC-00-N-MEMORY — Memory Palace Quarter
@@ -149,3 +149,14 @@ Mission: structured space for unknown future capabilities without destabilizing 
 
 ## Creation and retirement rules
 Create a neighborhood only when a coherent capability cluster, distinct governance/resource profile, or stable navigation destination justifies it. Do not create one for visual fullness. Merging/retirement preserves IDs, history, links, operational bindings, and a reviewed migration record.
+
+
+## Historical Batch 02 neighborhood disposition
+
+The original Batch 02 Neighborhood Directory is preserved as provenance. Its JVC-04 and JVC-11 neighborhood tables were superseded by the later canonical detailed district blueprints:
+- JVC-04 now owns Civilization OS functions: registry, lifecycle, history/archives, economy, events, construction/expansion and City observability.
+- JVC-11 now owns the user's Personal OS: goals, projects, commitments, learning/mastery, attention, accessibility, routines and continuity.
+- Creation/product incubation/creative work maps to JVC-02; enterprise/marketplace to Venture Studio and controlled asset-exchange capabilities; agent academy to Agent Workforce and Professional Domain Intelligence.
+- Historical city economy/transit/environment/population/events/history functions map to JVC-04 and the dedicated City OS, Transit, Activity/Weather and Population specifications.
+
+All historical neighborhood capabilities have explicit current destinations. This is an intentional canonical reallocation, not a claim that the old tables are byte-identical to the current directory. **Canonical count semantics (owner-approved 2026-12-04):** JVC-00 is the Central Hub outside the 12 principal districts; JVC-01..JVC-12 are the 12 principal districts; JVC-∞ is the separate Expansion Frontier. Preserve all IDs. OD-031 and OD-032 are CLOSED owner decisions (2026-12-04 and 2026-12-05).

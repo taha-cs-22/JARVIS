@@ -72,7 +72,35 @@
 | JARVIS-REQ-SEC-001 | External integrations isolated and least privilege | External Relations; Security Governance | Connector isolation tests |
 
 ## Historical functional and non-functional IDs
-The original Batch 01 `FR-*` identifiers are retained in `01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md` (FR-ASSIST, VOICE, UI, RUNTIME, DESKTOP, MISSION, WORKFLOW, AGENT, SKILL, TOOL, MEM, KNOW, CIV, VIS, GOV, RES, REL and EXT families). The original `NFR-*` identifiers are retained in `NON_FUNCTIONAL_REQUIREMENTS_DETAILED.md` (PERF, RES, REL, SEC, PRIV, UX, MAINT, INT, OBS and TEST families).
+All 67 original Batch 01 `FR-*` identifiers were re-extracted from `JARVIS_MASTER_DOCUMENTATION/01_PRODUCT_FOUNDATION/03_FUNCTIONAL_REQUIREMENTS.md` in the original Batch 01 ZIP and compared bidirectionally with `01_PRODUCT_FOUNDATION/FUNCTIONAL_REQUIREMENTS_DETAILED.md`. All 67 historical IDs are present; no historical ID is missing, renamed, or unexpectedly substituted. The current detailed specification now contains 77 unique IDs: 67 historical requirements plus ten later approved additions, including the restored `FR-A11Y-001`. The 46 original Batch 01 `NFR-*` identifiers were independently confirmed in the original `04_NON_FUNCTIONAL_REQUIREMENTS.md` source and are present in `NON_FUNCTIONAL_REQUIREMENTS_DETAILED.md` (identifier-level evidence only).
 
 ## Traceability status
 All historical Batch 01 requirement IDs are mapped to current design documents and intended verification groups. Code references, commits, actual test IDs/results, evidence artifacts and human acceptance remain pending until an implementation work package is separately authorized and executed.
+
+
+## Batch 59 follow-up — FR/NFR identifier reconciliation (verified at identifier level)
+
+The original Batch 01 ZIP was re-materialized from the Library and its functional and non-functional source members were inspected directly. The original functional source member `03_FUNCTIONAL_REQUIREMENTS.md` contains 67 unique historical `FR-*` identifiers. The current detailed FR specification contains 77 unique identifiers: all 67 historical IDs plus the ten approved later additions. A bidirectional set comparison found zero missing historical IDs and zero unexpected IDs outside the historical set plus the approved additions.
+
+The Batch 58 count of 76 was caused by an extraction-pattern defect: `FR-[A-Z]+-NNN` did not match the alphanumeric family in `FR-A11Y-001`. The corrected pattern is `FR-[A-Z0-9]+-NNN`. The `FR-A11Y-001` requirement was already present and is grounded by `19_CAPABILITY_DOSSIERS/CAP-026_UNIVERSAL_ACCESSIBILITY.md`; Batch 59 refined its wording, not its identifier presence.
+
+The original Batch 01 `04_NON_FUNCTIONAL_REQUIREMENTS.md` source member contains 46 unique `NFR-*` identifiers; all 46 are represented in the current detailed NFR specification.
+
+**Disposition:** historical Batch 01 FR/NFR identifier preservation is verified. Paragraph-level meaning, rationale, acceptance details, and supersession reconciliation remain open. No implementation or release claim follows from this check.
+
+
+## Batch 69 — Requirements Traceability source reconciliation
+
+All 16 non-empty blocks in the original Batch 01 REQUIREMENTS_TRACEABILITY.md source member have explicit dispositions in BATCH_COMPLETION_REPORTS/BATCH_69_BATCH01_REQUIREMENTS_TRACEABILITY_PARAGRAPH_RECONCILIATION.md.
+
+The original 43 unique JARVIS-REQ identifiers are all present in this canonical crosswalk. Each has a design destination and intended verification method. This remains design-level traceability: planned verification is not test evidence, and no requirement is marked IMPLEMENTATION_VERIFIED without target implementation and reproducible evidence.
+
+The historical status vocabulary is preserved distinctly:
+- APPROVED: explicit product direction.
+- BASELINE: consolidated requirement from approved direction.
+- PROPOSED: design recommendation awaiting owner acceptance.
+- BENCHMARK_REQUIRED: measured evaluation required.
+- OPEN: insufficiently specified.
+- IMPLEMENTATION_VERIFIED: target implementation tested with evidence.
+
+Batch 59 FR/NFR identifier evidence and Batch 60 PRD section mapping do not substitute for semantic paragraph reconciliation. Later approved requirement IDs remain separate from the historical 43 JARVIS-REQ IDs.

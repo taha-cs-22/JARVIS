@@ -33,3 +33,12 @@ The historical `MANIFEST_SHA256.txt` shipped with Batch 07 is a source-archive a
 
 ## Source-of-truth rule
 Use the current canonical specifications in this repository for implementation planning. Use the original archives in the user's Library as historical source evidence when a provenance or wording question remains. Any unresolved conflict must be recorded in `FINAL_VALIDATION/OPEN_DECISIONS_REGISTER.md`; do not silently choose between versions.
+
+## Batch 56 follow-up — source-file identity
+
+The archive ZIP hashes, byte sizes and entry counts were reverified against this register for all ten listed ZIP copies. In addition, the ten Batch 07–08 Markdown documents currently represented in GitHub were compared to their original ZIP-member bytes using Git blob SHA-1. All ten GitHub blobs differ from their corresponding original ZIP members, so byte identity is not claimed. A manual full-text comparison of all ten confirmed that substantive sections, requirements, decisions and acceptance content are preserved; observed differences are Markdown formatting/serialization (list indentation, table syntax and line wrapping). Content reconciliation for these ten documents is complete. The original archives remain the historical source of truth; paragraph-level reconciliation for Batch 01–06 and other historical material remains open.
+
+
+## Batch 01 manifest and paragraph reconciliation — Batch 71
+
+The original Batch 01 ZIP was re-materialized from the user's Library and its registered SHA-256 verified. Its 11 Markdown members contain 598 non-empty blocks; all 598 now have explicit paragraph-level dispositions in Batch 61–71 reports. The original 2,511-byte BATCH_01_MANIFEST.json was parsed; all 11 listed paths exist and all per-file byte sizes, whitespace-token word counts and SHA-256 hashes match the actual ZIP member bytes. The archive contains 12 entries total: 11 Markdown files plus the JSON manifest. Batch 01 source reconciliation is complete; Batch 02–06 remain open.

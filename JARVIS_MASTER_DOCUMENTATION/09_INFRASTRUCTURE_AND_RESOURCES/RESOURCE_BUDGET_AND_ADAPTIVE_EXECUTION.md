@@ -29,3 +29,8 @@ Every job records owner, mission/package, start/end, resource reservation, actua
 
 ## 8. Acceptance
 Test CPU/RAM/disk pressure, provider quota exhaustion, worker runaway, render overload, cancellation latency, priority scheduling, hard-budget enforcement and graceful degradation while voice and safety remain responsive.
+
+
+## City Economy integration
+
+The City-facing accounting, cross-district transfer and cost-visibility contract is defined in ../03_CIVILIZATION_BLUEPRINT/CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md. This runtime specification remains authoritative for budget hierarchy, hard limits and adaptive execution. City projections do not allocate or authorize resources.

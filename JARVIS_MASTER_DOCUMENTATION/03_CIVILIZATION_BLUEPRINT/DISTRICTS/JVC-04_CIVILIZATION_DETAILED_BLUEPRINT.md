@@ -49,3 +49,13 @@ Duplicate ID → reject. Event gap → mark projection stale and reconcile. Regi
 
 ## 10. Acceptance
 Unique stable identities; auditable lifecycle transitions; replayable event history; consistent projections; transparent resource accounting; no director/agent self-grant; controlled expansion; and verified backup/recovery of registry state.
+
+
+## 11. Digital population projection
+
+The district's Population Services and Agent Society views consume the detailed Digital Population and Agent Society contract at ../DIGITAL_POPULATION_AND_AGENT_SOCIETY.md. The spatial registry owns resident-to-location references and City projection metadata; the Agent Workforce owns agent descriptors and delegation; Mission/Work Package services own assignments; Runtime/Observability owns execution evidence; Policy owns authorization; Resource Manager owns budget enforcement. A district or building may display workforce organization but cannot instantiate, dispatch, authorize or promote an agent to WORKING. All operational presence must be grounded in fresh runtime evidence; decorative and simulated entities remain visibly distinct.
+
+
+## 12. City Economy and Resource Exchange
+
+Economy Exchange exposes capacity, reservations, measured consumption, estimates, forecasts and transfer history through the canonical City Economy and Resource Exchange contract at ../CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md. JVC-04 owns the spatial/economy projection metadata only. Resource Manager/Scheduler own allocation, metering and hard-limit enforcement; Policy owns spending, provider and data-egress approvals. A district cannot mint capacity, approve its own budget, transfer credentials/data by a ledger operation or commit external spend.

@@ -33,3 +33,8 @@ Malformed event → quarantine; duplicate event → deduplicate; out-of-order ev
 
 ## 8. Acceptance
 Replayable projections; no fabricated activity; event provenance; stale-state visibility; reduced-motion support; deterministic ambient behavior in tests; operational and ambient state remain independent.
+
+
+## Normative Living World and History contract
+
+LIVING_WORLD_EVENTS_AND_CIVILIZATION_HISTORY.md is the canonical contract for clock domains, ambient/simulated/imported versus operational sources, event envelopes/lifecycle, district activity aggregation, history provenance, Hall of Evolution, replay and acceptance. This document remains the user-facing ambient/operational presentation model. Decorative ambience never asserts runtime health or real-world weather, and operational history is read-only and source-backed.

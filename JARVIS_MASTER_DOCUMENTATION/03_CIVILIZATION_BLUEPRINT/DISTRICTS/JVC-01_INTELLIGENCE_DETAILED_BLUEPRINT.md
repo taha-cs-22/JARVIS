@@ -79,3 +79,53 @@ Show active research, evidence queue, contradictions, knowledge freshness, disco
 
 ## Acceptance
 Neighborhood/building registry; research/evidence schemas; testable lifecycle; preserved provenance; access control; source-traceable outputs; resource budgets; and no hidden external research.
+
+
+## Core Research Case record
+
+Every research case should preserve:
+- Stable research ID and version.
+- Requesting user, project and/or mission.
+- Primary question and decomposed subquestions.
+- Explicit scope, exclusions and authorization context.
+- Sources, source identifiers and collection/capture timestamps.
+- Research method, search strategy and tool/provider context.
+- Evidence records and claim-to-evidence/counterevidence mapping.
+- Conflicts, dissent, assumptions and unresolved questions.
+- Confidence, uncertainty, freshness and limitations.
+- Research agents/roles and tool invocations with audit correlation.
+- Resource/time budget and actual usage where measurable.
+- Findings, conclusions, recommended next steps and delivery artifacts.
+- Reviewer/verification state and delivery status.
+
+A research record is not an approval record. Proposed actions must enter Mission intake and governance.
+
+## Evidence item model
+
+An evidence item should distinguish:
+- Source record and source identity.
+- Captured content, excerpt or artifact reference.
+- Source publication/event date and capture/observation date.
+- Provenance chain and transformations.
+- Claim supported or challenged.
+- Verification method, verifier and verification time.
+- Confidence and reliability assessment.
+- Sensitivity, access policy and data classification.
+- Freshness/expiry or revalidation policy.
+- Related research case, mission, report and decision.
+
+A source being accessible does not make its contents true. A citation alone does not establish causality. Contradictory evidence remains visible.
+
+## Specialist research role catalog
+
+Potential role profiles include Research Planner, Literature Analyst, Technical Investigator, Source Verifier, Evidence Analyst, Data Analyst, Pattern Analyst, Foresight Analyst, Risk Analyst, Knowledge Curator, Report Synthesizer and Independent Reviewer.
+
+These are role definitions, not a requirement to keep every agent running permanently. Agent instantiation, tool access and concurrency are separately scoped and resource-budgeted.
+
+## External research safety
+
+Research scope and external access must be explicit. Public/open-source investigation is limited to permitted public resources. Private or restricted systems must not be probed without explicit authorization. Source data follows its classification and egress policy. Reverse engineering is limited to authorized material. Experiments with side effects require isolation and separate approval.
+
+## Visual and performance acceptance
+
+The district view should expose active research cases, evidence verification queue, unresolved contradictions, knowledge freshness, discovery alerts, strategic briefs awaiting review and resource use by mission where available. Detailed evidence loads only when selected. High-volume source events are grouped/aggregated rather than animated one by one.

@@ -33,3 +33,8 @@ Schema mismatch → adapter or reject. World unavailable → degrade without cor
 
 ## Acceptance
 World registry and compatibility checks; isolated scopes; traceable cross-world data; explicit connection/revocation; bounded resources; failure isolation; and no privilege inheritance.
+
+
+## Normative expansion and gate governance
+
+World registration, expansion proposals, trust reviews, connection approvals, resource limits, data exchange, revocation and retirement are governed by ../EXPANSION_AND_WORLD_GATE_GOVERNANCE.md. This district represents registered worlds and their scoped interfaces; it cannot approve its own connections or confer inherited trust. A connected world receives only the exact approved operation/data scope and remains subject to central policy, resource and audit controls.

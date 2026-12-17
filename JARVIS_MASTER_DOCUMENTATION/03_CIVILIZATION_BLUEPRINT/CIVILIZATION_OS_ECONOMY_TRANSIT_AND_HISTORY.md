@@ -40,3 +40,63 @@ City history supports timeline, as-of views and version comparisons. Historical 
 
 ## 9. Acceptance
 Registry consistency; no ghost agents; resource values reconcile with source manager; estimated/forecast labels; event provenance; time-aware history; access filtering; lifecycle transitions and archive retention.
+
+
+## 10. Civilization OS logical module boundaries
+
+| Logical module | Responsibility | Authority |
+|---|---|---|
+| Spatial Registry | Stable IDs, entity types, hierarchy, canonical names and parent validation | Owns spatial identity |
+| Relationship Graph | Adjacency, service, dependency, transit and world links | Owns spatial/semantic relationship records; does not grant trust |
+| Blueprint Registry | Versioned district/building/facility blueprints | Owns blueprint versions |
+| Lifecycle Manager | Construction, commissioning, maintenance, suspension, retirement and archive metadata | Owns spatial lifecycle records |
+| Operational Projection | Maps authorized runtime events/read models into City state | Owns projection metadata only |
+| City Query Service | Provides filtered City/district/neighborhood/building read models | Read-only projection; no operational authority |
+
+## 11. Operational projection pipeline
+
+Authoritative runtime events/read models → entity/event mapper → access and classification check → projection validation → spatial operational state → City/district/building read models → visual renderer.
+
+The mapper rejects unknown event schemas, unresolved entity bindings and unauthorized data. Failed projections are recorded for bounded retry or operator review. Sensitive payloads are not copied into visual state; only minimum metadata and authorized deep links are exposed.
+
+A projection may contain operational state, health, activity level, resource pressure, mission counts by state, event summary, last activity time, freshness, source references and projection version.
+
+## 12. Typed City command model
+
+City commands may propose a district/building, approve a blueprint, begin construction/commissioning, mark maintenance, suspend/retire an entity, move a spatial entity, update an asset manifest, create a typed relationship or reconcile an operational binding.
+
+Every command request records actor, target, action, reason, expected entity version, correlation ID and approval reference where required. Commands affecting policy, permissions, external connectivity, retention or resource commitments route through the corresponding governance owner. The City renderer never executes arbitrary scripts because a building is selected.
+
+## 13. Concurrency and consistency
+
+Registry edits use optimistic version checks. Stale updates are rejected rather than overwriting newer state. Event projection is idempotent; offsets/checkpoints are recorded. Read models can be rebuilt/reconciled from authoritative records where possible. Blueprint versions remain immutable snapshots; structural changes require explicit migration plans.
+
+## 14. Failure behavior
+
+- Runtime event unavailable: show last known projection with a visible stale indicator.
+- Unknown event schema: quarantine; do not guess a mapping.
+- Missing spatial binding: record unresolved mapping and avoid fabricated status.
+- Visual asset missing: render a fallback marker while preserving the entity record.
+- COS unavailable: independent runtime/mission operations continue; City reports unavailable/degraded.
+- Duplicate event: idempotent projection with duplicate detection.
+- Access/classification check unavailable: do not disclose restricted payloads; show a safe unavailable state.
+
+## 15. Performance and security
+
+Keep registry and operational metadata lightweight; store geometry separately from identity; load read models by region/query; cache stable metadata with explicit version invalidation; stream geometry/interiors on demand; avoid per-building polling where event projection exists; aggregate high-volume activity at district level.
+
+Every query enforces user access. Sensitive mission/memory content must not leak through district counts or labels. Validate asset paths/references, restrict structural commands by role/approval, audit lifecycle changes, treat external-world metadata as untrusted and prohibit arbitrary code execution through scene metadata.
+
+## 16. Renderer-independent acceptance
+
+Registry integrity, versioning, operational projection, idempotency, access control, stale-state handling, lifecycle commands and read-model correctness must be testable independently of the 3D renderer.
+
+
+## 17. City Economy contract
+
+The City-facing economy model is specified in CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md. Civilization OS renders typed capacity and cost projections but does not enforce resource admission, mint capacity, approve spending or move data. Resource Manager/Scheduler own reservation, allocation, metering and hard caps; Policy owns provider, spending and egress approvals. Projections distinguish measured, provider-reported, estimated, reserved, forecast and unknown values and preserve source freshness and provenance.
+
+
+## 18. Living World events and history
+
+The detailed event/history contract is defined in LIVING_WORLD_EVENTS_AND_CIVILIZATION_HISTORY.md. Civilization OS owns spatial registry and projection metadata; authoritative runtime, mission, resource, governance and audit services own their events and source state. City history is a provenance-linked, access-filtered read model. It preserves event time/record time, version and supersession; it cannot rewrite source history, infer operational state from ambience or authorize the evolution cycle.

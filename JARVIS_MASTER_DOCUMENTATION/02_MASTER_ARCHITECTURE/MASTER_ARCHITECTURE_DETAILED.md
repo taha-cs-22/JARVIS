@@ -128,3 +128,184 @@ Architecture changes follow Observe → Discover → Challenge/Simulate → Prop
 
 ## 16. Related authoritative documents
 Product Vision; Detailed Product Requirements; Architecture Principles; System Context; Service Ownership; Cross-Capability Integration Matrix; OpenCode Master Handoff; ADR-0001..ADR-0009; Security/Governance Master Architecture; Runtime Architecture; Voice/Experience; City Master Blueprint; 27 Capability Dossiers; API/Event Contracts; Resource Budgets; Acceptance/Traceability.
+
+
+## 17. Batch 01 architecture baseline preservation addendum
+
+This section makes source-derived architecture clauses explicit while retaining the current approved ownership, plane and governance model. It does not promote proposed ADRs or authorize implementation.
+
+### 17.1 Modular monolith recommendation and extraction criteria
+
+A modular monolith is the recommended starting implementation shape, subject to repository inspection, measured workload and review. Reasons include constrained target hardware, lower early operational overhead, local debugging/reproducibility and easier initial transactional consistency. Explicit internal contracts and replaceable adapters remain mandatory.
+
+Potential future process-extraction candidates are:
+- Voice runtime, if device/audio lifecycle requires process isolation.
+- Model Gateway, if provider concurrency or security isolation justifies it.
+- Agent execution workers, if sandboxing or parallel workloads require isolation.
+- 3D renderer, because UI/rendering lifecycle differs from background runtime.
+- Search/indexing workers, if resource scheduling requires isolation.
+
+Extraction must be justified by measured reliability, security, resource or operational need—not by a desire to use microservices. ADR-0010 remains Proposed pending repository/workload evidence.
+
+### 17.2 Logical component and authority catalog
+
+These stable IDs identify logical responsibilities, not required processes or packages.
+
+| Component ID | Component | Primary responsibility | Authority boundary |
+|---|---|---|---|
+| JARVIS-CMP-EXP-001 | Voice Experience | Audio interaction and speech UX | Presentation only |
+| JARVIS-CMP-EXP-002 | Energy Core Controller | Three approved visibility modes | Presentation only |
+| JARVIS-CMP-EXP-003 | Desktop Shell | Workspace navigation | Presentation only |
+| JARVIS-CMP-CIV-001 | Civilization Visual Engine | Render spatial world | Presentation only |
+| JARVIS-CMP-EXP-004 | Universal Presentation Engine | Select/compose contextual views | Read/presentation |
+| JARVIS-CMP-INT-001 | Intent Manager | Classify user intent | Advisory/control request |
+| JARVIS-CMP-INT-002 | Context Manager | Manage session and entity context | Context authority only |
+| JARVIS-CMP-INT-003 | Reasoning Engine | Analyze and formulate responses | Advisory |
+| JARVIS-CMP-INT-004 | Planning Engine | Produce structured plans | Planning |
+| JARVIS-CMP-OPS-001 | Project Service | Project identity and lifecycle | Project state |
+| JARVIS-CMP-OPS-002 | Mission Orchestrator | Mission lifecycle and coordination | Mission state |
+| JARVIS-CMP-OPS-003 | Workflow Engine | Execute workflow definitions | Workflow state |
+| JARVIS-CMP-OPS-004 | Agent Registry/Runtime | Register and invoke agents | Scoped agent execution |
+| JARVIS-CMP-OPS-005 | Skill Registry | Reusable capability contracts | Capability metadata |
+| JARVIS-CMP-OPS-006 | Tool Registry | Registered tool contracts | Tool metadata |
+| JARVIS-CMP-OPS-007 | Execution Broker | Controlled side-effect execution | Execution gate |
+| JARVIS-CMP-OPS-008 | Verification and Delivery | Validate and deliver outcomes | Verification record |
+| JARVIS-CMP-GOV-001 | Identity Service | User/service/agent identity | Identity authority |
+| JARVIS-CMP-GOV-002 | Policy Engine | Evaluate permissions and constraints | Authorization authority |
+| JARVIS-CMP-GOV-003 | Approval Engine | Record scoped approvals | Approval authority |
+| JARVIS-CMP-GOV-004 | Audit Ledger | Record material actions and decisions | Audit authority |
+| JARVIS-CMP-DATA-001 | Operational Store | Authoritative operational entities | Data authority by entity |
+| JARVIS-CMP-DATA-002 | Event Infrastructure | Publish/consume domain events | Event transport/history |
+| JARVIS-CMP-DATA-003 | Hindsight Adapter | Advisory experience memory | No authorization authority |
+| JARVIS-CMP-DATA-004 | Knowledge Service | Structured knowledge and retrieval | Knowledge authority |
+| JARVIS-CMP-INF-001 | Background Runtime | Lifecycle and supervision | Runtime lifecycle |
+| JARVIS-CMP-INF-002 | Model Gateway | Provider abstraction and routing | Provider mediation |
+| JARVIS-CMP-INF-003 | Resource Scheduler | Resource budgets and priorities | Resource allocation |
+| JARVIS-CMP-INF-004 | Integration Gateway | External connections | Scoped connectivity |
+| JARVIS-CMP-INF-005 | Observability and Recovery | Health, telemetry, backup and recovery | Operational health |
+
+### 17.3 Runtime/UI IPC requirements
+
+The background runtime owns permitted ongoing assistant capabilities and operational coordination. Desktop UI is a client of the runtime.
+
+- UI exit must not implicitly stop the runtime.
+- Runtime shutdown must be explicit and observable.
+- IPC must authenticate local clients and validate message schemas, caller scope and freshness.
+- UI restart must reconnect to the existing runtime and reconstruct current read state.
+- Runtime must not continue unauthorized or unbounded work merely because it runs in the background.
+- Duplicate runtime ownership, session creation and mission dispatch must be prevented.
+
+The exact IPC technology and final process model remain implementation decisions after repository inspection and security/benchmark review.
+
+### 17.4 Mission execution control sequence
+
+The normative path is:
+
+```mermaid
+sequenceDiagram
+    actor User
+    participant UX as Voice/Desktop
+    participant INT as Intent and Planning
+    participant MIS as Mission Orchestrator
+    participant POL as Policy Engine
+    participant APR as Approval Engine
+    participant EXE as Execution Broker
+    participant TOOL as Registered Tool
+    participant VER as Verification
+
+    User->>UX: Request
+    UX->>INT: Intent and authorized context
+    INT->>MIS: Mission proposal
+    MIS->>POL: Evaluate proposed actions
+    POL-->>MIS: Allow / approval required / deny
+    alt Approval required
+        MIS->>APR: Request exact-scope approval
+        APR-->>User: Present action, scope and risk
+        User-->>APR: Approve or reject
+        APR-->>MIS: Recorded decision
+    end
+    MIS->>EXE: Authorized operation request
+    EXE->>POL: Revalidate current scope
+    POL-->>EXE: Permit or deny
+    EXE->>TOOL: Execute within scope
+    TOOL-->>EXE: Result
+    EXE-->>MIS: Execution record
+    MIS->>VER: Verify acceptance criteria
+    VER-->>MIS: Evidence and outcome
+    MIS-->>UX: Delivery summary
+    UX-->>User: Result and evidence
+```
+
+A model or agent may propose an operation, but only the controlled execution path may perform protected side effects.
+
+### 17.5 Data ownership and read models
+
+Each domain entity has one authoritative owner. Examples:
+- Mission Service owns mission lifecycle.
+- Project Service owns project metadata and lifecycle.
+- Agent Registry owns agent definitions; invocation records belong to operations history.
+- Approval Engine owns approval records.
+- Policy Engine owns policy rules and evaluation decisions.
+- Audit Ledger owns audit records.
+- Civilization Service owns spatial registry and visual mappings, not mission truth.
+- Memory Service owns memory records, not permissions.
+- Knowledge Service owns curated knowledge records and provenance.
+- Artifact Service owns artifact metadata and storage references.
+
+Read models may be duplicated for performance, but must be rebuildable or reconcilable from authoritative sources and clearly marked as derived.
+
+### 17.6 Event-driven internal architecture
+
+Components communicate through explicit commands, queries and domain events. The first implementation may use in-process dispatch and a durable event/outbox pattern rather than a separate message broker.
+
+Every event contract shall include, as applicable:
+- Stable event ID and event type.
+- Schema/version.
+- Occurrence timestamp and source entity/component.
+- Correlation and causation identifiers.
+- Payload schema.
+- Data classification and access policy.
+- Idempotent consumer behavior where relevant.
+
+Delivery is not assumed exactly once. Consumers must tolerate retries, duplicates, delayed delivery and reconciliation after gaps.
+
+### 17.7 Model Gateway contract
+
+The Model Gateway abstracts configured providers and model profiles. It should support provider registration; model capability metadata; routing by task requirements; cost/latency/privacy constraints; timeouts and bounded retry; rate-limit handling; fallback only to configured permitted alternatives; token/cost accounting where available; provider-specific request/response normalization; and secret isolation.
+
+The user's OpenCode model preference does not authorize changing product provider configuration. Product-level routing is designed independently and configured explicitly. Fallback must not silently widen data sharing, cost or permissions.
+
+### 17.8 Resource Scheduler and priority
+
+The Resource Scheduler tracks/budgets CPU, RAM, disk/storage I/O, network, GPU/accelerator where available, model tokens/provider cost, agent execution time, rendering/asset memory and human attention for approval/review.
+
+Priority order:
+1. Safety, governance and data integrity.
+2. Core runtime and voice availability.
+3. Authorized active missions.
+4. Recovery and essential maintenance.
+5. User-requested visual inspection.
+6. Optional indexing, discovery, simulation and decorative effects.
+
+The scheduler shall defer, throttle or suspend nonessential work under pressure and expose the reason.
+
+### 17.9 Civilization architecture relationship
+
+The Civilization comprises a spatial registry; world-state/read models; lifecycle/event projection; visual streaming; navigation/interaction; building/district operational mappings; and history/expansion records. Runtime/domain services remain the source of operational truth. The City may issue a command request only through the same mission and governance path as any other UI.
+
+### 17.10 Offline and degradation model
+
+When internet connectivity is absent:
+- Local wake-word detection remains available if local dependencies are healthy.
+- Local UI and local data remain available.
+- Local operations may continue only within available capability and authorization.
+- Hosted model inference and external APIs are unavailable unless a configured alternate route exists.
+- Queued network-dependent work is marked Waiting/Offline, not silently reported as Running.
+- Memory retrieval reports which stores/providers are unavailable.
+- Reconnect/recovery reconciles state and avoids duplicate side effects.
+
+### 17.11 Quality attributes and deliberately open decisions
+
+Architecture priorities are safety/authorization correctness, data integrity, local-first resilience, resource awareness, replaceable technology adapters, observability, testability, maintainability and progressive visual scalability.
+
+The following remain open or benchmark-dependent: desktop framework; 3D engine; STT/TTS engines; database and graph/vector products; event transport; local model runtime; cloud provider; IPC technology; packaging/installer technology; and final process/service extraction boundaries. Each requires a decision record and evidence before implementation lock-in.

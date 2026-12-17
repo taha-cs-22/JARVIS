@@ -29,3 +29,8 @@ All systems use common identity, policy, audit, data classification, resource bu
 
 ## 6. Acceptance
 Unknowns remain explicit; Nexus has no hidden execution path; forecasts expose uncertainty; recovery is evidence-verified; no automatic capability activation; all consequential actions pass the normal approval gate.
+
+
+## Expansion and World Gate governance
+
+Nexus, Possibility Observatory and the Expansion Frontier may surface candidate worlds and expansion proposals, but proposal lifecycle, trust review, owner approval, resource commitment, connection, revocation and retirement follow EXPANSION_AND_WORLD_GATE_GOVERNANCE.md. Unknown Vault records unresolved compatibility, provenance, license or trust questions; it cannot convert an unresolved item into approval.

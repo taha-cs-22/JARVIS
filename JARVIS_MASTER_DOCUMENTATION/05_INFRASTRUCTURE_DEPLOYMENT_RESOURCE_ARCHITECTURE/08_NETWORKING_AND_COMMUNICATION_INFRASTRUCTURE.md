@@ -49,3 +49,8 @@ Record destination identity, provider adapter, status code class, latency, bytes
 
 ## 10. Open decisions
 IPC protocol, event transport, local firewall posture, provider connection pooling, proxy support, federation protocol, and service discovery require security and performance evaluation.
+
+
+## City route projection boundary
+
+The City-facing route semantics and World Gate visualization contract are defined in ../03_CIVILIZATION_BLUEPRINT/TRANSIT_AND_NETWORK_SYSTEMS.md. This networking specification remains authoritative for actual communication, IPC authentication, egress mediation, message validation, bounded retries, cancellation, credential scope and network failure. A rendered Neural or World Gate route is not proof of successful delivery or authorization.

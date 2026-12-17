@@ -83,3 +83,8 @@ Measure queue depth/age, admission denials, wait time, preemption count, task ru
 
 ## 11. Open decisions
 Scheduling library, OS-level job controls, GPU scheduling, token accounting precision, thermal signals, and cloud placement policy require prototype measurements. Exact thresholds must be tuned on the target hardware and documented per deployment profile.
+
+
+## City Economy integration
+
+City Economy and Resource Exchange defines the City-facing resource taxonomy, reservation visibility, cost semantics and transfer provenance. This scheduler remains authoritative for admission, queueing, leases, metering, preemption and hard enforcement. See ../03_CIVILIZATION_BLUEPRINT/CITY_ECONOMY_AND_RESOURCE_EXCHANGE.md. City requests must use typed scheduler contracts and pass policy admission.

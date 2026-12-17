@@ -41,3 +41,8 @@
 | REQ-035 | Recoverability | Recovery and Infrastructure | Backup/restore drills |
 
 Each requirement must eventually link to implemented component IDs, exact test IDs, evidence artifacts, and a human acceptance decision. Blank implementation/evidence fields are not passes.
+
+
+## Requirement → capability → acceptance traceability
+
+Read `REQUIREMENT_CAPABILITY_ACCEPTANCE_TRACEABILITY_MATRIX.md` for a 35/35 requirement mapping to canonical capability IDs and acceptance groups. This is design-level mapping only; exact executable test IDs, fixtures, build/environment references, execution results and human acceptance remain pending. All 35 rows are DESIGN_ONLY / NOT_EXECUTED.
