@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "repository": "taha-cs-22/JARVIS",
-  "branch": "remediation/pr2-review-2026-12-17",
+  "branch": "docs/public-identity-adr-0019",
   "baseline_tree_sha": "589f7ffec0bb4835fe2ce6e5cce8ae214708eb13",
   "baseline_commit": "71e303f2c30bd22fd785360762a70b3eb1626c7d",
   "baseline_tracked_files": 446,
